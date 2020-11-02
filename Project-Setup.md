@@ -8,6 +8,8 @@ A new repository under my personal GitHub account (musakahya) has been successfu
 
 Considering that I am coming more from a Bitbucket background rather than mastering in GitHub, it is a very useful start for me to familiarize myself more with the basics of this platform. Even though I bring my overall Git experience together with myself into this project, I still find it useful to become more aware of how things work in GitHub. To facilitate my adoption process, I'm watching the video suggested by the Professor and keep investing more playing with the platform.
 
-**3. Examine Wikidata**
+**3. Apply for a Twitter development account**
 
-**4. Test Wikidata API**
+**4. Examine Wikidata**
+
+**5. Test Wikidata API**
