@@ -6,10 +6,17 @@ A new repository under my personal GitHub account (musakahya) has been successfu
 
 ## 2. Study Git as a version management system
 
-Considering that I am coming more from a Bitbucket background rather than mastering in GitHub, it is a useful start for me to familiarize myself more with the basics of this platform. Even though I bring my overall Git experience together with myself into this project, I still find it useful to become more aware of how things work in GitHub. To facilitate my adoption process, I'm watching the video suggested by the Professor and keep investing more playing with the platform. The notes taken during my learning process has been captured below.
+I have 2 years of working experience with Bitbucket. Even though I can't count myself as an expert of Bitbucket or any Git platform, I have average knowledge about how to structure a development project, which git flow to prefer, how to use pull and merge features. With GitHub, I am planning to increase my understanding on the usage of labels, issues and the Wiki pages. Following is the notes taken throughout my learning process. I allocate most of the space to the aforementioned topics where I still keep short notes about basic Git concepts and commands as a refresher.
+
+### How to use GitHub with Visual Studio Code?
+* Install GitHub Pull Requests and Issues extension
+* Sign In with the GitHub credentials
+* Start with cloning an existing repository
 
 ## 3. Apply for a Twitter developer account
 
 ## 4. Examine Wikidata
+
+Wikidata is a central repository for a comprehensive set of data that maintains a structured format. Being in a machine-readable format presents a great opportunity for leveraging the data for programmatic purposes. It also offers APIs that can be consumed while creating an integration between Wikidata and another system of interest. In the scope of this project, Wikidata is planned to be used for enriching the textual COVID-19 related content that will be pulled social networking platforms. Objects, attributes or phrases detected in the mentioned textual content may be cross checked or enriched with the entities available in the Wikidata.
 
 ## 5. Test Wikidata API
