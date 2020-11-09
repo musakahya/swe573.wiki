@@ -13,7 +13,15 @@ I have 2 years of working experience with Bitbucket. Even though I can't count m
 * Sign In with the GitHub credentials
 * Start with cloning an existing repository
 
-## 3. Apply for a Twitter developer account
+## 3. Setup access to Reddit API
+
+Reddit API is used for querying COVID-19 related posts. Following steps are taken in order to get access to Reddit API with NodeJS implementation.
+1. Start a new NodeJS project
+2. Link NodeJS project to this GitHub project
+3. Create an account on Reddit
+4. Create a developer app on Reddit, obtain app id and app secret information
+5. Make request to Reddit OAuth API for getting an access token
+6. Use access token to access Reddit APIs
 
 ## 4. Examine Wikidata
 
