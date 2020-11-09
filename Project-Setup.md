@@ -17,6 +17,6 @@ I have 2 years of working experience with Bitbucket. Even though I can't count m
 
 ## 4. Examine Wikidata
 
-Wikidata is a central repository for a comprehensive set of data that maintains a structured format. Being in a machine-readable format presents a great opportunity for leveraging the data for programmatic purposes. It also offers APIs that can be consumed while creating an integration between Wikidata and another system of interest. In the scope of this project, Wikidata is planned to be used for enriching the textual COVID-19 related content that will be pulled social networking platforms. Objects, attributes or phrases detected in the mentioned textual content may be cross checked or enriched with the entities available in the Wikidata.
+Wikidata is a central repository for a comprehensive set of data that maintains a structured format. Being in a machine-readable format presents a great opportunity for leveraging the data for programmatical purposes. It also offers APIs that can be consumed while creating an integration between Wikidata and another system of interest. In the scope of this project, Wikidata is planned to be used for enriching the textual COVID-19 related content that will be pulled from social networking platforms. Objects, attributes or phrases detected in the mentioned textual content may be cross checked or enriched with the entities available in the Wikidata.
 
 ## 5. Test Wikidata API
