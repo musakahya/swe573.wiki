@@ -4,5 +4,7 @@ This page demonstrates the weekly effort that is dedicated to the project.
 | ------------- |:-------------:| -----:|-----:|
 | 1      | Create and organize GitHub project | 60 |  setup  |
 | 1      | Apply for a Twitter developer account      |   15 |    setup, task |
-| 1 | Practice Wikidata and its API      |    - |    task |
-| 1 | Document results of first week research      |    - |    documentation, task |
+| 1 | Document results of first week research      |    13 |    documentation, task |
+| 2 | Practice Wikidata and its API      |    40 |    task |
+| 2 | Document results of first week research      |    50 |    documentation, task |
+| 2 | Integrate GitHub with Visual Studio Code      |    15 |    setup |
