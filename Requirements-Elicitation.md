@@ -10,9 +10,9 @@ Requirements Elicitation is a step where client is asked to answer a set of ques
 8. In which format the outcome of this analysis must be presented? Is it a one-time report or a live dashboard with more user interaction?
 9. What information is expected to be obtained from the analysis of social media posts?
 10. Is there any limit on the scope of the data to be pulled? E.g. demographics or behavioral attributes.
-11. Is there anything else that is not covered in the previous questions?
-12. What metrics about COVID-19 related social media posts are you interested in?
-13. How would you need these metrics to be presented?
-14. Are you interested in combining social media posts with any other data source? If yes, how and why?
-15. Should the solution work on-demand e.g. end user runs a report and gets a set of results or should it work in the back end and have the results always ready and up to date in the product to be created?
+11. What metrics about COVID-19 related social media posts are you interested in?
+12. How would you need these metrics to be presented?
+13. Are you interested in combining social media posts with any other data source? If yes, how and why?
+14. Should the solution work on-demand e.g. end user runs a report and gets a set of results or should it work in the back end and have the results always ready and up to date in the product to be created?
+15. Is there anything else that is not covered in the previous questions?
 
