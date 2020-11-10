@@ -1,7 +1,7 @@
 Requirements Elicitation is a step where client is asked to answer a set of questions which will help with determining the requirements and the scope of the project. Considering that the rest of the project will be built according to the answers obtained at this step, it's very critical to ask right questions and get clear answers. In the scope of this project which aims at analyzing short text data coming from social media sources, the following questions are expected to clarify the need to a certain extent.
 
 1. Can you describe the high level process from beginning to end?
-2. What motivation drive us to create a solution for the given problem?
+2. What motivation drives us to create a solution for the given problem?
 3. How is the solution accessible to the end user?
 4. Who is the audience that the solution will target?
 5. How users of the product are expected to interact with the product? What should they be able to obtain from this product offering?
