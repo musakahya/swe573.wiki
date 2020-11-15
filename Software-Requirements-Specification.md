@@ -34,13 +34,13 @@ The customer has been presented with a series of questions in order to understan
 
 **Q**: How do you need analysis to be presented?
 
-**A**: Charts that are available on the site.
+**A**: Via charts that are available on the site.
 
 **Q**: Are you interested in combining social media posts with any other data source? If yes, how and why?
 
 **A**: Entities captured from the social media posts can be enriched by finding the right match from comprehensive data sources such as Wikidata.
 
-### Functional Components
+### Functional Requirements
 
 | No | Functional Requirements|
 | :------------- |:-------------|
