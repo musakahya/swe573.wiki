@@ -2,7 +2,7 @@ Software Requirements Specification document consists of requirements elicitatio
 
 ### Requirements Elicitation
 
-The customer has been asked a series of questions in order to understand the expectations. Following is a list of questions together with the answers obtained from the customer.
+The customer has been presented with a series of questions in order to understand the expectations from the product. Following is the list of questions together with the answers obtained from the customer.
 
 **Q**: Can you describe the high level process from beginning to end?
 
