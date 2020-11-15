@@ -42,7 +42,7 @@ The customer has been presented with a series of questions in order to understan
 
 ### Functional Requirements
 
-| No | Functional Requirements|
+| No | Functional Requirement|
 | :------------- |:-------------|
 | FR1      | User is able to create an account. |
 | FR2      | User logins with his account. |
@@ -56,7 +56,7 @@ The customer has been presented with a series of questions in order to understan
 | FR10 | Data is updated in the back end and user view is refreshed on a regular cadence.      |
 
 ### Non-functional Requirements
-| No | Non-functional Requirements|
+| No | Non-functional Requirement|
 | :------------- |:-------------|
 | NFR1      | Historical data is kept safe and private. |
 | NFR2      | No user can see other user's historical data. |
