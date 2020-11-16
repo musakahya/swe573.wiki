@@ -1,4 +1,4 @@
-Software Requirements Specification document consists of requirements elicitation, functional requirements, non-functional requirements, scenarios and mockups, respectively.
+Software Requirements Specification document consists of requirements elicitation, functional requirements, non-functional requirements, and mockups, respectively.
 
 ### Requirements Elicitation
 
