@@ -74,6 +74,10 @@ The customer has been presented with a series of questions in order to understan
 
 ### Mockups
 
+Login screen
+
+![](https://i.ibb.co/0hxyKWJ/login.png)
+
 Landing page
 
 ![](https://i.ibb.co/4drQBKP/landing-page.png)
