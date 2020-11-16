@@ -72,6 +72,12 @@ The customer has been presented with a series of questions in order to understan
 | NFR12      | Searching is easy and doesn't require user training. |
 | NFR13      | Analysis is easy to understand and readable. |
 
-### Scenarios
-
 ### Mockups
+
+Landing page
+
+![](https://i.ibb.co/4drQBKP/landing-page.png)
+
+Result screen
+
+![](https://i.ibb.co/zGnH6gq/popular-people.png)
