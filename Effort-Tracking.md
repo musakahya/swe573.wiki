@@ -13,3 +13,4 @@ This page demonstrates the weekly effort that is dedicated to the project.
 | 3 | Document answers for elicitation questions      |    15 |    requirements specification|
 | 3 | Write down functional and non-functional requirements      |    41 |    requirements specification|
 | 3 | Reorganize GitHub issues |    8 |    requirements specification|
+| 3 | Prepare mockups |    84 |    requirements specification|
