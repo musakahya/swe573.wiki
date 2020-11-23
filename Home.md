@@ -9,4 +9,6 @@ This wiki is dedicated to SWE 573 class term project. It is used as a project ma
 
 1. [Project Setup](https://github.com/musakahya/swe573/wiki/Project-Setup): Pre-work is done to kick off the project. This includes discovery of GitHub, Wikidata and social media platforms such as Twitter and Reddit as a potential data source to be used throughout the project.
 
-2. [Software Requirements Specification](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification): Requirements are elicited with the customer and organized as a Software Requirements Specification document.
+2. [Requirements Elicitation](https://github.com/musakahya/swe573/wiki/Requirements-Elicitation): Requirements are elicited with the customer.
+
+3. [Software Requirements Specification](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification): Requirements are organized as an SRS file.
