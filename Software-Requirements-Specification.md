@@ -27,12 +27,12 @@ Project is hosted on AWS. Django framework is used for establishing front and ba
 * Maximum traffic is 100 concurrent users and the computing resources are allocated accordingly.
 ## 3. External Interface Requirements
 ### User Interfaces
-* Login Page
+Login Page
 ![](https://i.ibb.co/0hxyKWJ/login.png)
-* Sign Up Page
-* Home Page
+Sign Up Page
+Home Page
 ![](https://i.ibb.co/4drQBKP/landing-page.png)
-* Results Page
+Results Page
 ![](https://i.ibb.co/zGnH6gq/popular-people.png)
 ### Hardware Interfaces
 ### Software Interfaces
