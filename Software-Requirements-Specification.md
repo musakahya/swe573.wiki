@@ -27,6 +27,13 @@ Project is hosted on AWS. Django framework is used for establishing front and ba
 * Maximum traffic is 100 concurrent users and the computing resources are allocated accordingly.
 ## 3. External Interface Requirements
 ### User Interfaces
+* Login Page
+![](https://i.ibb.co/0hxyKWJ/login.png)
+* Sign Up Page
+* Home Page
+![](https://i.ibb.co/4drQBKP/landing-page.png)
+* Results Page
+![](https://i.ibb.co/zGnH6gq/popular-people.png)
 ### Hardware Interfaces
 ### Software Interfaces
 ### Communication Interfaces
@@ -67,17 +74,3 @@ Project is hosted on AWS. Django framework is used for establishing front and ba
 | NFR11      | Secret values are not hard coded in the codebase and not shared in GitHub. |
 | NFR12      | Searching is easy and doesn't require user training. |
 | NFR13      | Analysis is easy to understand and readable. |
-
-### Mockups
-
-Login screen
-
-![](https://i.ibb.co/0hxyKWJ/login.png)
-
-Landing page
-
-![](https://i.ibb.co/4drQBKP/landing-page.png)
-
-Result screen
-
-![](https://i.ibb.co/zGnH6gq/popular-people.png)
