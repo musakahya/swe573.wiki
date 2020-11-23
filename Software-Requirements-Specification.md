@@ -3,7 +3,7 @@ This document, that is known as Software Requirements Specifications, aims at br
 ## Table of Contents
 1. **Introduction:** purpose, intended audience, project scope
 2. **Project Description:** operating environment, constraints, assumptions
-3. **External Interface Requirements:** user interfaces, hardware interfaces, software interfaces, communication interfaces
+3. **External Interface Requirements:** user interfaces, software interfaces
 4. **Functional Requirements**
 5. **Non-functional Requirements:** performance, security, quality
 
@@ -27,6 +27,9 @@ Project is hosted on AWS. Django framework is used for establishing front and ba
 * Maximum traffic is 100 concurrent users and the computing resources are allocated accordingly.
 ## 3. External Interface Requirements
 ### User Interfaces
+
+Pages that constitute the entire user experience are depicted as follows.
+
 Login Page
 
 ![](https://i.ibb.co/0hxyKWJ/login.png)
@@ -39,15 +42,12 @@ Results Page
 
 ![](https://i.ibb.co/zGnH6gq/popular-people.png)
 
-### Hardware Interfaces
-
-Supported devices are web browsers.
-
 ### Software Interfaces
 
+Software components used in the development of this product is presented as follows. 
 
+![](https://i.ibb.co/NWmVTp8/573-Project-Architecture.jpg)
 
-### Communication Interfaces
 ## 4. Functional Requirements
 ## 5. Non-functional Requirements
 ### Performance
