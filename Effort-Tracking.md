@@ -9,8 +9,9 @@ This page demonstrates the weekly effort that is dedicated to the project.
 | 2 | Document results of first week research      |    50 |    documentation, task |
 | 2 | Integrate GitHub with Visual Studio Code      |    15 |    setup |
 | 2 | Reddit API set up with NodeJS      |    38 |    setup |
-| 2 | Prepare requirements elicitation questions      |    36 |    requirements specification|
-| 3 | Document answers for elicitation questions      |    15 |    requirements specification|
-| 3 | Write down functional and non-functional requirements      |    41 |    requirements specification|
-| 3 | Reorganize GitHub issues |    8 |    requirements specification|
-| 3 | Prepare mockups |    84 |    requirements specification|
+| 2 | Prepare requirements elicitation questions      |    36 |    requirements elicitation|
+| 3 | Document answers for elicitation questions      |    15 |    requirements elicitation|
+| 3 | Write down functional and non-functional requirements      |    41 |    software requirements specification|
+| 3 | Reorganize GitHub issues |    8 |    software requirements specification|
+| 3 | Prepare mockups |    84 |    software requirements specification|
+| 4 | Prepare SRS file |    159 |    software requirements specification|
