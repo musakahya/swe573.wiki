@@ -44,22 +44,22 @@ Results Page
 
 ### Software Interfaces
 
-Software components used in the development of this product is presented as follows. 
+Software components used in the development of this product is presented as follows. The architecture is still in progress.
 
 ![](https://i.ibb.co/NWmVTp8/573-Project-Architecture.jpg)
 
-## 4. Functional Requirements
-## 5. Non-functional Requirements
-### Performance
-### Security
-### Quality
+The application is expected to have interaction with the following external APIs:
 
-### Functional Requirements
+* Reddit API
+* Wikidata API
+* TagMe API
+
+## 4. Functional Requirements
 
 | No | Functional Requirement|
 | :------------- |:-------------|
-| FR1      | User is able to create an account. |
-| FR2      | User logins with his account. |
+| FR1      | User is able to create a new account. New accounts must have a unique email address. |
+| FR2      | User logins with his account. Unauthenticated usage is prevented. |
 | FR3 | User is able to search for a keyword in free text form and submits it via clicking a submit button from the landing page.      |
 | FR4 | User sees previous searches performed by him in the landing page.      |
 | FR5 | User is able to repeat a previous search by selecting it from the landing page and receive up to date analysis for the same search.      |
@@ -69,19 +69,36 @@ Software components used in the development of this product is presented as foll
 | FR9 | Upon searching for a topic, user is presented with a daily line chart showing the count of posts under the given topic from last 7 days.      |
 | FR10 | Data is updated in the back end and user view is refreshed on a regular cadence.      |
 
-### Non-functional Requirements
+## 5. Non-functional Requirements
+### Performance
 | No | Non-functional Requirement|
 | :------------- |:-------------|
-| NFR1      | Historical data is kept safe and private. |
-| NFR2      | No user can see other user's historical data. |
-| NFR3      | No profiling is done based on the data collected from the social media. |
-| NFR4      | User credentials are kept safe and encrypted. |
-| NFR5      | The app is able to serve 100 concurrent users. |
-| NFR6      | Database can scale to higher capacity. |
-| NFR7      | Disaster recovery is planned. |
-| NFR8      | Site is highly available to users from different regions. |
-| NFR9      | It is easy to do future deployments. |
-| NFR10      | Project is documented with details. |
-| NFR11      | Secret values are not hard coded in the codebase and not shared in GitHub. |
-| NFR12      | Searching is easy and doesn't require user training. |
-| NFR13      | Analysis is easy to understand and readable. |
+| NFRPE1      | The app is able to serve 100 concurrent users. |
+| NFRPE2      | Site is highly available to users from different regions. |
+
+### Security
+| No | Non-functional Requirement|
+| :------------- |:-------------|
+| NFRSE1      | User credentials are kept safe and encrypted. |
+| NFRSE2      | Secret values are not hard coded in the codebase and not shared in GitHub. |
+
+### Privacy
+| No | Non-functional Requirement|
+| :------------- |:-------------|
+| NFRPR1      | Historical data is kept safe and private. |
+| NFRPR2      | No user can see other user's historical data. |
+| NFRPR3      | No profiling is done based on the data collected from the social media. |
+
+### Sustainability
+| No | Non-functional Requirement|
+| :------------- |:-------------|
+| NFRSU1      | Database can scale to higher capacity. |
+| NFRSU2      | Disaster recovery is planned. |
+| NFRSU3      | It is easy to do future deployments. |
+| NFRSU4      | Project is documented with details. |
+
+### Usability
+| No | Non-functional Requirement|
+| :------------- |:-------------|
+| NFRU1      | Searching is easy and doesn't require user training. |
+| NFRU2      | Analysis is easy to understand and readable. |
