@@ -70,6 +70,9 @@ The application is expected to have interaction with the following external APIs
 | FR10 | Data is updated in the back end and user view is refreshed on a regular cadence.      |
 
 ## 5. Non-functional Requirements
+
+Non-functional requirements are grouped under performance, security, privacy, sustainability and usability categories.
+
 ### Performance
 | No | Non-functional Requirement|
 | :------------- |:-------------|
