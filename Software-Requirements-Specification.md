@@ -99,14 +99,11 @@ Displaying aggregated social media insights to the end user for the entered keyw
 
 | Req. # | Requirement | Priority | Last Revision Date| Reviewed By |
 | :------------- |:-------------|:-------------|:-------------|:-------------|
-| FR.3.1 | Connect to external APIs, pull required data.      | 5 | November 24, 2020 | Musa Kahya |
-| FR.3.2 | Preprocess data so that semantically useless parts are eliminated from the textual data.      | 5 | November 24, 2020 | Musa Kahya |
-| FR.3.3 | Do entity linking on the textual data.      | 5 | November 24, 2020 | Musa Kahya |
-| FR.3.4 | Show entities to the end user. Clicking an entity provides more information about the entity by pulling extra information from Wikidata.      | 5 | November 24, 2020 | Musa Kahya |
-| FR.3.5 | Offer a view where a list of recent posts for the given subject from last 7 days is presented in a tabular format.      | 5 | November 24, 2020 | Musa Kahya |
-| FR.3.6 | Offer a view where a list of people who are sending most posts for the given subject from last 7 days is presented in a tabular format.      | 5 | November 24, 2020 | Musa Kahya |
-| FR.3.7 | Offer a view where a list of people who are getting the most interaction for the given subject from last 7 days is presented in a tabular format.    | 5 | November 24, 2020 | Musa Kahya |
-| FR.3.8 | Offer a view where a daily line chart showing the count of posts under the given topic from last 7 days is presented.      | 5 | November 24, 2020 | Musa Kahya |
+| FR.3.1 | Show entities to the end user. Clicking an entity provides more information about the entity by pulling extra information from Wikidata.      | 5 | November 24, 2020 | Musa Kahya |
+| FR.3.2 | Offer a view where a list of recent posts for the given subject from last 7 days is presented in a tabular format.      | 5 | November 24, 2020 | Musa Kahya |
+| FR.3.3 | Offer a view where a list of people who are sending most posts for the given subject from last 7 days is presented in a tabular format.      | 5 | November 24, 2020 | Musa Kahya |
+| FR.3.4 | Offer a view where a list of people who are getting the most interaction for the given subject from last 7 days is presented in a tabular format.    | 5 | November 24, 2020 | Musa Kahya |
+| FR.3.5 | Offer a view where a daily line chart showing the count of posts under the given topic from last 7 days is presented.      | 5 | November 24, 2020 | Musa Kahya |
 
 ### FR.4 Search History
 
