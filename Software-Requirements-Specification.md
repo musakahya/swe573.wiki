@@ -10,6 +10,7 @@ This document, that is known as Software Requirements Specifications, aims at br
   * [System requirements](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#system-requirements)
   * [Consraints](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#constraints)
   * [Assumptions](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#assumptions)
+  * [Definitions](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#definitions)
 
 * [Functional Requirements](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#4-functional-requirements)
   * [Authentication and authorization](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#fr1-authentication-and-authorization)
@@ -46,6 +47,8 @@ It is a web based application that works with authenticated login. A user is abl
 * There is already customer demand for the end product.
 * User is familiar with the way the selected social media platform works.
 * Maximum traffic is 100 concurrent users and the computing resources are allocated accordingly.
+### Definitions
+* **Priority**: Same priority scale is used throughout this file. 5 indicates that the given item is of critical importance to the success of the project and can not be left out, 4 stands for an item that is important to the project success and its inclusion is highly encourage. 3 means that the item is a nice to have and project can still satisfy business requirements without its existence. 2 is for describing a low priority nice to have item, that contributes to the project, but may not be included in the first iteration. Finally, 1 priority level indicates that the item's contribution to the project is minimal and should be omitted at the beginning of the project.
 
 ## 3. Functional Requirements
 
