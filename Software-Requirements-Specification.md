@@ -44,6 +44,7 @@ Project is hosted on AWS. Django framework is used for establishing front and ba
 * Data privacy limitation: No user profiling is allowed. The application must satisfy the terms of usage of the selected social media platform.
 * Technology constraint: Project is to be developed with Python Django framework.
 ### Assumptions
+* Application is web based.
 * There is already customer demand for the end product.
 * User is familiar with the way the selected social media platform works.
 * Maximum traffic is 100 concurrent users and the computing resources are allocated accordingly.
@@ -84,8 +85,8 @@ The product consists of four main functional activities: authentication and auth
 
 This group of requirements ensure that authentication and authorization flows satisfy customer requirements.
 
-| No | Functional Requirement|
-| :------------- |:-------------|
+| Req. # | Requirement | Priority | Last Revision Data | Reviewed By |
+| :------------- |:-------------|:-------------|:-------------|:-------------|
 | FR.1.1      | Unauthenticated usage is not allowed. Every user must have a valid account. |
 | FR.1.2      | User can create a new account. New accounts must have a unique email address. |
 | FR.1.3      | New accounts must use a unique email address. |
@@ -98,8 +99,8 @@ This group of requirements ensure that authentication and authorization flows sa
 
 This group of requirements contribute to the main functionality of the web application, that is searching for a keyword within the posts obtained from the given social media platform.
 
-| No | Functional Requirement|
-| :------------- |:-------------|
+| Req. # | Requirement | Priority | Last Revision Data | Reviewed By |
+| :------------- |:-------------|:-------------|:-------------|:-------------|
 | FR.2.1 | User can search for a keyword in free text form and submits it via clicking a submit button from the landing page.      |
 | FR.2.2 | Search box displays suggested search terms after user enters at least three characters into the search area.      |
 | FR.2.3 | Suggestion mechanism works based on a dictionary source. Related words are pulled from the selected dictionary and presented to the user as suggested search terms.      |
@@ -107,13 +108,14 @@ This group of requirements contribute to the main functionality of the web appli
 | FR.2.5 | Selecting a suggested search term via keyboard or mouse puts that value into the search box. Clicking submit starts the search process.      |
 | FR.2.6 | Search box is located in the landing page in a way that it is easy to find and use for users.     |
 | FR.2.7 | Search term is looked up in the selected social media platform and derived analysis are presented to the user in results screen.     |
+| FR.2.8 | Search box has a placeholder text that shows example search term such as COVID-19.     |
 
 ### FR.3 Display Results
 
 Displaying aggregated social media insights to the end user for the entered keyword is the key component of the entire initiative. This is where the web application connects to the external APIs, fetches required data, preprocesses and aggregates it in a way that it is for end users to consume.
 
-| No | Functional Requirement|
-| :------------- |:-------------|
+| Req. # | Requirement | Priority | Last Revision Data | Reviewed By |
+| :------------- |:-------------|:-------------|:-------------|:-------------|
 | FR.3.1 | Connect to external APIs, pull required data.      |
 | FR.3.2 | Preprocess data so that semantically useless parts are eliminated from the textual data.      |
 | FR.3.3 | Do entity linking on the textual data.      |
@@ -127,50 +129,33 @@ Displaying aggregated social media insights to the end user for the entered keyw
 
 Search History section that will be located inside the landing page gives end users the flexibility of repeating previous searches without having to remember each.
 
-| No | Functional Requirement|
-| :------------- |:-------------|
+| Req. # | Requirement | Priority | Last Revision Data | Reviewed By |
+| :------------- |:-------------|:-------------|:-------------|:-------------|
 | FR.4.1 | User sees last 10 keywords searched by him in the landing page in a tabular format.    |
 | FR.4.2 | User is able to repeat a previous search by clicking "Repeat" button.    |
 | FR.4.3 | Repeating a previous search starts a fresh search for the given keyword.    |
 
 ### FR.5 Others
-| No | Functional Requirement|
-| :------------- |:-------------|
+| Req. # | Requirement | Priority | Last Revision Data | Reviewed By |
+| :------------- |:-------------|:-------------|:-------------|:-------------|
 | FR.5.1 | Data is updated in the back end and user view is refreshed on a regular cadence.      |
 
 ## 5. Non-functional Requirements
 
 Non-functional requirements are grouped under performance, security, privacy, sustainability and usability categories.
 
-### NFR.1 Performance
-| No | Non-functional Requirement|
-| :------------- |:-------------|
-| NFR.1.1      | The app is able to serve 100 concurrent users. |
-| NFR.1.2      | Site is highly available to users from different regions. |
-
-### NFR.2 Security
-| No | Non-functional Requirement|
-| :------------- |:-------------|
-| NFR.2.1      | User credentials are kept safe and encrypted. |
-| NFR.2.2      | Secret values are not hard coded in the codebase and not shared in GitHub. |
-
-### NFR.3 Privacy
-| No | Non-functional Requirement|
-| :------------- |:-------------|
-| NFR.3.1      | Historical data is kept safe and private. |
-| NFR.3.2      | No user can see other user's historical data. |
-| NFR.3.3      | No profiling is done based on the data collected from the social media. |
-
-### NFR.4 Sustainability
-| No | Non-functional Requirement|
-| :------------- |:-------------|
-| NFR.4.1      | Database can scale to higher capacity. |
-| NFR.4.2      | Disaster recovery is planned. |
-| NFR.4.3      | It is easy to do future deployments. |
-| NFR.4.4      | Project is documented with details. |
-
-### NFR.5 Usability
-| No | Non-functional Requirement|
-| :------------- |:-------------|
-| NFR.5.1      | Searching is easy and doesn't require user training. |
-| NFR.5.2      | Analysis is easy to understand and readable. |
+| Req. # | Category | Requirement | Priority | Last Revision Data | Reviewed By |
+| :------------- | :------------- |:-------------|:-------------|:-------------|:-------------|
+| NFR.1.1      | Performance      | The app is able to serve 100 concurrent users. |
+| NFR.1.2      | Performance      | Site is highly available to users from different regions. |
+| NFR.2.1      | Security      | User credentials are kept safe and encrypted. |
+| NFR.2.2      | Security      | Secret values are not hard coded in the codebase and not shared in GitHub. |
+| NFR.3.1      | Privacy      | Historical data is kept safe and private. |
+| NFR.3.2      | Privacy      | No user can see other user's historical data. |
+| NFR.3.3      | Privacy      | No profiling is done based on the data collected from the social media. |
+| NFR.4.1      | Sustainability      | Database can scale to higher capacity. |
+| NFR.4.2      | Sustainability      | Disaster recovery is planned. |
+| NFR.4.3      | Sustainability      | It is easy to do future deployments. |
+| NFR.4.4      | Sustainability      | Project is documented with details. |
+| NFR.5.1      | Usability      | Searching is easy and doesn't require user training. |
+| NFR.5.2      | Usability      | Analysis is easy to understand and readable. |
