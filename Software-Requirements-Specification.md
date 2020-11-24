@@ -113,9 +113,10 @@ Search History section that will be located inside the landing page gives end us
 
 | Req. # | Requirement | Priority | Last Revision Date| Reviewed By |
 | :------------- |:-------------|:-------------|:-------------|:-------------|
-| FR.4.1 | User sees last 10 keywords searched by him in the landing page in a tabular format.    | 5 | November 24, 2020 | Musa Kahya |
-| FR.4.2 | User is able to repeat a previous search by clicking "Repeat" button.    | 5 | November 24, 2020 | Musa Kahya |
-| FR.4.3 | Repeating a previous search starts a fresh search for the given keyword.    | 5 | November 24, 2020 | Musa Kahya |
+| FR.4.1 | System saves all search actions performed by the user.    | 5 | November 24, 2020 | Musa Kahya |
+| FR.4.2 | User sees last 10 keywords searched by him/her in the landing page in a tabular format.    | 5 | November 24, 2020 | Musa Kahya |
+| FR.4.3 | User is able to repeat a previous search by clicking "Repeat" button.    | 5 | November 24, 2020 | Musa Kahya |
+| FR.4.4 | Repeating a previous search starts a fresh search for the given keyword.    | 5 | November 24, 2020 | Musa Kahya |
 
 ### FR.5 Others
 | Req. # | Requirement | Priority | Last Revision Date| Reviewed By |
