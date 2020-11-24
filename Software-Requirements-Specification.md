@@ -57,76 +57,76 @@ The application is expected to have interaction with the following external APIs
 ## 4. Functional Requirements
 
 Functional requirements are grouped under authentication and authorization, keyword search, search history, reporting and others categories.
-### Authentication and Authorization
+### FR.1 Authentication and Authorization
 | No | Functional Requirement|
 | :------------- |:-------------|
-| FR1      | Unauthenticated usage is not allowed. Every user must have a valid account. |
-| FR2      | User can create a new account. New accounts must have a unique email address. |
-| FR3      | New accounts must use a unique email address. |
-| FR4      | User can reset password when forgotten. Resetting password sends an email to the account owner. |
-| FR5      | User can enable "Remember Me" option and stay authenticated for a predefined duration. |
-| FR6      | There is only one type of user, that is standard user. There is no administrative role. |
+| FR.1.1      | Unauthenticated usage is not allowed. Every user must have a valid account. |
+| FR.1.2      | User can create a new account. New accounts must have a unique email address. |
+| FR.1.3      | New accounts must use a unique email address. |
+| FR.1.4      | User can reset password when forgotten. Resetting password sends an email to the account owner. |
+| FR.1.5      | User can enable "Remember Me" option and stay authenticated for a predefined duration. |
+| FR.1.6      | There is only one type of user, that is standard user. There is no administrative role. |
 
-### Keyword Search
+### FR.2 Keyword Search
 | No | Functional Requirement|
 | :------------- |:-------------|
-| FR7 | User can search for a keyword in free text form and submits it via clicking a submit button from the landing page.      |
-| FR8 | Search box displays suggested search terms after user enters at least three characters into the search area.      |
-| FR9 | Selecting a suggested search term via keyboard or mouse puts that value into the search box. Clicking submit starts the search process.      |
+| FR.2.1 | User can search for a keyword in free text form and submits it via clicking a submit button from the landing page.      |
+| FR.2.2 | Search box displays suggested search terms after user enters at least three characters into the search area.      |
+| FR.2.3 | Selecting a suggested search term via keyboard or mouse puts that value into the search box. Clicking submit starts the search process.      |
 
-### Display Results
+### FR.3 Display Results
 | No | Functional Requirement|
 | :------------- |:-------------|
-| FR10 | Upon searching for a topic, user is presented with a list of recent posts for the given subject from last 7 days.      |
-| FR11 | Upon searching for a topic, user is presented with a list of people who are sending most posts for the given subject from last 7 days.      |
-| FR12 | Upon searching for a topic, user is presented with a list of people who are getting the most interaction for the given subject from last 7 days.    |
-| FR13 | Upon searching for a topic, user is presented with a daily line chart showing the count of posts under the given topic from last 7 days.      |
+| FR.3.1 | Upon searching for a topic, user is presented with a list of recent posts for the given subject from last 7 days.      |
+| FR.3.2 | Upon searching for a topic, user is presented with a list of people who are sending most posts for the given subject from last 7 days.      |
+| FR.3.3 | Upon searching for a topic, user is presented with a list of people who are getting the most interaction for the given subject from last 7 days.    |
+| FR.3.4 | Upon searching for a topic, user is presented with a daily line chart showing the count of posts under the given topic from last 7 days.      |
 
-### Search History
+### FR.4 Search History
 | No | Functional Requirement|
 | :------------- |:-------------|
-| FR14 | User sees last 10 keywords searched by him in the landing page in a tabular format.    |
-| FR15 | User is able to repeat a previous search by clicking "Repeat" button.    |
-| FR16 | Repeating a previous search starts a fresh search for the given keyword.    |
+| FR.4.1 | User sees last 10 keywords searched by him in the landing page in a tabular format.    |
+| FR.4.2 | User is able to repeat a previous search by clicking "Repeat" button.    |
+| FR.4.3 | Repeating a previous search starts a fresh search for the given keyword.    |
 
-### Others
+### FR.5 Others
 | No | Functional Requirement|
 | :------------- |:-------------|
-| FR17 | Data is updated in the back end and user view is refreshed on a regular cadence.      |
+| FR.5.1 | Data is updated in the back end and user view is refreshed on a regular cadence.      |
 
 ## 5. Non-functional Requirements
 
 Non-functional requirements are grouped under performance, security, privacy, sustainability and usability categories.
 
-### Performance
+### NFR.1 Performance
 | No | Non-functional Requirement|
 | :------------- |:-------------|
-| NFRPE1      | The app is able to serve 100 concurrent users. |
-| NFRPE2      | Site is highly available to users from different regions. |
+| NFR.1.1      | The app is able to serve 100 concurrent users. |
+| NFR.1.2      | Site is highly available to users from different regions. |
 
-### Security
+### NFR.2 Security
 | No | Non-functional Requirement|
 | :------------- |:-------------|
-| NFRSE1      | User credentials are kept safe and encrypted. |
-| NFRSE2      | Secret values are not hard coded in the codebase and not shared in GitHub. |
+| NFR.2.1      | User credentials are kept safe and encrypted. |
+| NFR.2.2      | Secret values are not hard coded in the codebase and not shared in GitHub. |
 
-### Privacy
+### NFR.3 Privacy
 | No | Non-functional Requirement|
 | :------------- |:-------------|
-| NFRPR1      | Historical data is kept safe and private. |
-| NFRPR2      | No user can see other user's historical data. |
-| NFRPR3      | No profiling is done based on the data collected from the social media. |
+| NFR.3.1      | Historical data is kept safe and private. |
+| NFR.3.2      | No user can see other user's historical data. |
+| NFR.3.3      | No profiling is done based on the data collected from the social media. |
 
-### Sustainability
+### NFR.4 Sustainability
 | No | Non-functional Requirement|
 | :------------- |:-------------|
-| NFRSU1      | Database can scale to higher capacity. |
-| NFRSU2      | Disaster recovery is planned. |
-| NFRSU3      | It is easy to do future deployments. |
-| NFRSU4      | Project is documented with details. |
+| NFR.4.1      | Database can scale to higher capacity. |
+| NFR.4.2      | Disaster recovery is planned. |
+| NFR.4.3      | It is easy to do future deployments. |
+| NFR.4.4      | Project is documented with details. |
 
-### Usability
+### NFR.5 Usability
 | No | Non-functional Requirement|
 | :------------- |:-------------|
-| NFRU1      | Searching is easy and doesn't require user training. |
-| NFRU2      | Analysis is easy to understand and readable. |
+| NFR.5.1      | Searching is easy and doesn't require user training. |
+| NFR.5.2      | Analysis is easy to understand and readable. |
