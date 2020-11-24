@@ -22,11 +22,6 @@ This document, that is known as Software Requirements Specifications, aims at br
   * [Search history](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#fr4-search-history)
   * [Others](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#fr5-others)
 * [Non-functional Requirements](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#5-non-functional-requirements)
-  * [Performance](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#nfr1-performance)
-  * [Security](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#nfr2-security)
-  * [Privacy](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#nfr3-privacy)
-  * [Sustainability](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#nfr4-sustainability)
-  * [Usability](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#nfr4-sustainability)
 
 ## 1. Introduction
 ### Purpose
@@ -87,13 +82,13 @@ This group of requirements ensure that authentication and authorization flows sa
 
 | Req. # | Requirement | Priority | Last Revision Data | Reviewed By |
 | :------------- |:-------------|:-------------|:-------------|:-------------|
-| FR.1.1      | Unauthenticated usage is not allowed. Every user must have a valid account. |
-| FR.1.2      | User can create a new account. New accounts must have a unique email address. |
-| FR.1.3      | New accounts must use a unique email address. |
-| FR.1.4      | User can reset password when forgotten. Resetting password sends an email to the account owner. |
-| FR.1.5      | User can enable "Remember Me" option and stay authenticated for a predefined duration. |
-| FR.1.6      | There is only one type of user, that is standard user. There is no administrative role. |
-| FR.1.7      | User can logout. Logging out safely terminates the current session. |
+| FR.1.1      | Unauthenticated usage is not allowed. Every user must have a valid account. | 5 |
+| FR.1.2      | User can create a new account. New accounts must have a unique email address. | 2 |
+| FR.1.3      | New accounts must use a unique email address. | 5 |
+| FR.1.4      | User can reset password when forgotten. Resetting password sends an email to the account owner. | 2 |
+| FR.1.5      | User can enable "Remember Me" option and stay authenticated for a predefined duration. | 1 |
+| FR.1.6      | There is only one type of user, that is standard user. There is no administrative role. | 3 | 
+| FR.1.7      | User can logout. Logging out safely terminates the current session. | 2 |
 
 ### FR.2 Keyword Search
 
@@ -101,14 +96,14 @@ This group of requirements contribute to the main functionality of the web appli
 
 | Req. # | Requirement | Priority | Last Revision Data | Reviewed By |
 | :------------- |:-------------|:-------------|:-------------|:-------------|
-| FR.2.1 | User can search for a keyword in free text form and submits it via clicking a submit button from the landing page.      |
-| FR.2.2 | Search box displays suggested search terms after user enters at least three characters into the search area.      |
-| FR.2.3 | Suggestion mechanism works based on a dictionary source. Related words are pulled from the selected dictionary and presented to the user as suggested search terms.      |
-| FR.2.4 | 5 suggested terms are displayed for a given keyword at maximum.      |
-| FR.2.5 | Selecting a suggested search term via keyboard or mouse puts that value into the search box. Clicking submit starts the search process.      |
-| FR.2.6 | Search box is located in the landing page in a way that it is easy to find and use for users.     |
-| FR.2.7 | Search term is looked up in the selected social media platform and derived analysis are presented to the user in results screen.     |
-| FR.2.8 | Search box has a placeholder text that shows example search term such as COVID-19.     |
+| FR.2.1 | User can search for a keyword in free text form and submits it via clicking a submit button from the landing page.      | 5 |
+| FR.2.2 | Search box displays suggested search terms after user enters at least three characters into the search area.      | 4 |
+| FR.2.3 | Suggestion mechanism works based on a dictionary source. Related words are pulled from the selected dictionary and presented to the user as suggested search terms.      | 4 |
+| FR.2.4 | 5 suggested terms are displayed for a given keyword at maximum.      | 3 |
+| FR.2.5 | Selecting a suggested search term via keyboard or mouse puts that value into the search box. Clicking submit starts the search process.      | 3 |
+| FR.2.6 | Search box is located in the landing page in a way that it is easy to find and use for users.     | 5 |
+| FR.2.7 | Search term is looked up in the selected social media platform and derived analysis are presented to the user in results screen.     |5 |
+| FR.2.8 | Search box has a placeholder text that shows example search term such as COVID-19.     | 4 |
 
 ### FR.3 Display Results
 
@@ -116,14 +111,14 @@ Displaying aggregated social media insights to the end user for the entered keyw
 
 | Req. # | Requirement | Priority | Last Revision Data | Reviewed By |
 | :------------- |:-------------|:-------------|:-------------|:-------------|
-| FR.3.1 | Connect to external APIs, pull required data.      |
-| FR.3.2 | Preprocess data so that semantically useless parts are eliminated from the textual data.      |
-| FR.3.3 | Do entity linking on the textual data.      |
-| FR.3.4 | Show entities to the end user. Clicking an entity provides more information about the entity by pulling extra information from Wikidata.      |
-| FR.3.5 | Offer a view where a list of recent posts for the given subject from last 7 days is presented in a tabular format.      |
-| FR.3.6 | Offer a view where a list of people who are sending most posts for the given subject from last 7 days is presented in a tabular format.      |
-| FR.3.7 | Offer a view where a list of people who are getting the most interaction for the given subject from last 7 days is presented in a tabular format.    |
-| FR.3.8 | Offer a view where a daily line chart showing the count of posts under the given topic from last 7 days is presented.      |
+| FR.3.1 | Connect to external APIs, pull required data.      | 5 |
+| FR.3.2 | Preprocess data so that semantically useless parts are eliminated from the textual data.      | 5 |
+| FR.3.3 | Do entity linking on the textual data.      | 5 |
+| FR.3.4 | Show entities to the end user. Clicking an entity provides more information about the entity by pulling extra information from Wikidata.      | 5 |
+| FR.3.5 | Offer a view where a list of recent posts for the given subject from last 7 days is presented in a tabular format.      | 5 |
+| FR.3.6 | Offer a view where a list of people who are sending most posts for the given subject from last 7 days is presented in a tabular format.      | 5 |
+| FR.3.7 | Offer a view where a list of people who are getting the most interaction for the given subject from last 7 days is presented in a tabular format.    | 5 |
+| FR.3.8 | Offer a view where a daily line chart showing the count of posts under the given topic from last 7 days is presented.      | 5 |
 
 ### FR.4 Search History
 
@@ -131,14 +126,14 @@ Search History section that will be located inside the landing page gives end us
 
 | Req. # | Requirement | Priority | Last Revision Data | Reviewed By |
 | :------------- |:-------------|:-------------|:-------------|:-------------|
-| FR.4.1 | User sees last 10 keywords searched by him in the landing page in a tabular format.    |
-| FR.4.2 | User is able to repeat a previous search by clicking "Repeat" button.    |
-| FR.4.3 | Repeating a previous search starts a fresh search for the given keyword.    |
+| FR.4.1 | User sees last 10 keywords searched by him in the landing page in a tabular format.    | 5 |
+| FR.4.2 | User is able to repeat a previous search by clicking "Repeat" button.    | 5 |
+| FR.4.3 | Repeating a previous search starts a fresh search for the given keyword.    | 5 |
 
 ### FR.5 Others
 | Req. # | Requirement | Priority | Last Revision Data | Reviewed By |
 | :------------- |:-------------|:-------------|:-------------|:-------------|
-| FR.5.1 | Data is updated in the back end and user view is refreshed on a regular cadence.      |
+| FR.5.1 | Data is updated in the back end and user view is refreshed on a regular cadence.      | 5 |
 
 ## 5. Non-functional Requirements
 
@@ -146,16 +141,16 @@ Non-functional requirements are grouped under performance, security, privacy, su
 
 | Req. # | Category | Requirement | Priority | Last Revision Data | Reviewed By |
 | :------------- | :------------- |:-------------|:-------------|:-------------|:-------------|
-| NFR.1.1      | Performance      | The app is able to serve 100 concurrent users. |
-| NFR.1.2      | Performance      | Site is highly available to users from different regions. |
-| NFR.2.1      | Security      | User credentials are kept safe and encrypted. |
-| NFR.2.2      | Security      | Secret values are not hard coded in the codebase and not shared in GitHub. |
-| NFR.3.1      | Privacy      | Historical data is kept safe and private. |
-| NFR.3.2      | Privacy      | No user can see other user's historical data. |
-| NFR.3.3      | Privacy      | No profiling is done based on the data collected from the social media. |
-| NFR.4.1      | Sustainability      | Database can scale to higher capacity. |
-| NFR.4.2      | Sustainability      | Disaster recovery is planned. |
-| NFR.4.3      | Sustainability      | It is easy to do future deployments. |
-| NFR.4.4      | Sustainability      | Project is documented with details. |
-| NFR.5.1      | Usability      | Searching is easy and doesn't require user training. |
-| NFR.5.2      | Usability      | Analysis is easy to understand and readable. |
+| NFR.1.1      | Performance      | The app is able to serve 100 concurrent users. | 5 |
+| NFR.1.2      | Performance      | Site is highly available to users from different regions. | 3 |
+| NFR.2.1      | Security      | User credentials are kept safe and encrypted. | 5 |
+| NFR.2.2      | Security      | Secret values are not hard coded in the codebase and not shared in GitHub. | 5 |
+| NFR.3.1      | Privacy      | Historical data is kept safe and private. | 5 |
+| NFR.3.2      | Privacy      | No user can see other user's historical data. | 5 |
+| NFR.3.3      | Privacy      | No profiling is done based on the data collected from the social media. | 5 |
+| NFR.4.1      | Sustainability      | Database can scale to higher capacity. | 3 |
+| NFR.4.2      | Sustainability      | Disaster recovery is planned. | 3 |
+| NFR.4.3      | Sustainability      | It is easy to do future deployments. | 4 |
+| NFR.4.4      | Sustainability      | Project is documented with details. | 5 |
+| NFR.5.1      | Usability      | Searching is easy and doesn't require user training. | 5 |
+| NFR.5.2      | Usability      | Analysis is easy to understand and readable. | 5 |
