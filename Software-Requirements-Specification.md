@@ -12,7 +12,7 @@ This document, that is known as Software Requirements Specifications, aims at br
   * [Assumptions](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#assumptions)
   * [Definitions](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#definitions)
 
-* [Functional Requirements](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#4-functional-requirements)
+* [Functional Requirements](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#3-functional-requirements)
   * [Authentication and authorization](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#fr1-authentication-and-authorization)
   * [Keyword search](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#fr2-keyword-search)
   * [Display results](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#fr3-display-results)
