@@ -1,30 +1,32 @@
 This document, that is known as Software Requirements Specifications, aims at bringing clarity to the details of the software to be built. It starts with an introduction of the project and extends its scope to cover functional and non-functional requirements that the final product is expected to satisfy.
 
 ## Table of Contents
-* Introduction
-  * Purpose
-  * Intended audience
-  * Project scope
+* [Introduction](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#1-introduction)
+  * [Purpose](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#purpose)
+  * [Intended audience](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#intended-audience)
+  * [Project scope](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#project-scope)
 
-* Project Description
-  * Operating environment
-  * Constraints
-  * Assumptions
+* [Project Description](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#project-scope)
+  * [Operating environment](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#project-scope)
+  * [Consraints](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#constraints)
+  * [Assumptions](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#assumptions)
 
-* External Interface Requirements:
-  * user interfaces
-  * software interfaces
+* [External Interface Requirements](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#3-external-interface-requirements)
+  * [User interfaces](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#user-interfaces)
+  * [Software interfaces](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#software-interfaces)
 
-* Functional Requirements
-  * Authentication and authorization
-  * Keyword search
-  * Display results
-  * Search history
-  * Others
-* Non-functional Requirements
-  * Performance
-  * Security
-  * Quality
+* [Functional Requirements](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#4-functional-requirements)
+  * [Authentication and authorization](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#fr1-authentication-and-authorization)
+  * [Keyword search](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#fr2-keyword-search)
+  * [Display results](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#fr3-display-results)
+  * [Search history](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#fr4-search-history)
+  * [Others](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#fr5-others)
+* [Non-functional Requirements](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#5-non-functional-requirements)
+  * [Performance](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#nfr1-performance)
+  * [Security](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#nfr2-security)
+  * [Privacy](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#nfr3-privacy)
+  * [Sustainability](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#nfr4-sustainability)
+  * [Usability](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#nfr4-sustainability)
 
 ## 1. Introduction
 ### Purpose
