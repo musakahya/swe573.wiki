@@ -70,13 +70,12 @@ This group of requirements ensure that authentication and authorization flows sa
 
 | Req. # | Requirement | Priority |
 | :------------- |:-------------|:-------------|
-| FR.1.1      | Unauthenticated usage is not allowed. Every user must have a valid account. | 5 |
+| FR.1.1      | User can login with a valid email address and password. | 5 |
 | FR.1.2      | User can create a new account by providing first name, last name, email address and password. New accounts must have a unique email address. | 2 |
-| FR.1.3      | New accounts must use a unique email address. | 5 |
-| FR.1.4      | User can reset password when forgotten. Resetting password sends an email to the account owner. | 2 |
-| FR.1.5      | User can enable "Remember Me" option and stay authenticated for a predefined duration. | 1 |
-| FR.1.6      | There is only one type of user, that is standard user. There is no administrative role. | 3 |
-| FR.1.7      | User can logout. Logging out safely terminates the current session. | 2 |
+| FR.1.3      | User can reset password when forgotten. Resetting password sends an email to the account owner. | 2 |
+| FR.1.4      | User can enable "Remember Me" option and stay authenticated for a predefined duration. | 1 |
+| FR.1.5      | There is only one type of user, that is standard user. There is no administrative role. | 3 |
+| FR.1.6      | User can logout. Logging out safely terminates the current session. | 2 |
 
 ### FR.2 Keyword Search
 
