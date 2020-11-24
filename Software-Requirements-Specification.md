@@ -1,11 +1,30 @@
 This document, that is known as Software Requirements Specifications, aims at bringing clarity to the details of the software to be built. It starts with an introduction of the project and extends its scope to cover functional and non-functional requirements that the final product is expected to satisfy.
 
 ## Table of Contents
-1. **Introduction:** purpose, intended audience, project scope
-2. **Project Description:** operating environment, constraints, assumptions
-3. **External Interface Requirements:** user interfaces, software interfaces
-4. **Functional Requirements**: authentication and authorization, keyword search, display results, search history, others
-5. **Non-functional Requirements:** performance, security, quality
+* Introduction
+  * Purpose
+  * Intended audience
+  * Project scope
+
+* Project Description
+  * Operating environment
+  * Constraints
+  * Assumptions
+
+* External Interface Requirements:
+  * user interfaces
+  * software interfaces
+
+* Functional Requirements
+  * Authentication and authorization
+  * Keyword search
+  * Display results
+  * Search history
+  * Others
+* Non-functional Requirements
+  * Performance
+  * Security
+  * Quality
 
 ## 1. Introduction
 ### Purpose
@@ -21,6 +40,7 @@ Project is hosted on AWS. Django framework is used for establishing front and ba
 * Time limitation: Completion of the project is scheduled to January 20, 2020, which marks the end of the fall semester.
 * Budget limitation: Project needs to be completed within the free-tier usage offered by AWS.
 * Data privacy limitation: No user profiling is allowed. The application must satisfy the terms of usage of the selected social media platform.
+* Technology constraint: Project is to be developed with Python Django framework.
 ### Assumptions
 * There is already customer demand for the end product.
 * User is familiar with the way the selected social media platform works.
@@ -56,8 +76,12 @@ The application is expected to have interaction with the following external APIs
 
 ## 4. Functional Requirements
 
-Functional requirements are grouped under authentication and authorization, keyword search, search history, reporting and others categories.
+The product consists of four main functional activities: authentication and authorization, keyword search, display results, search history. Other requirements that is not represented by a specific category are gathered under "Other" group.
+
 ### FR.1 Authentication and Authorization
+
+This group of requirements ensure that authentication and authorization flows satisfy customer requirements.
+
 | No | Functional Requirement|
 | :------------- |:-------------|
 | FR.1.1      | Unauthenticated usage is not allowed. Every user must have a valid account. |
@@ -66,23 +90,41 @@ Functional requirements are grouped under authentication and authorization, keyw
 | FR.1.4      | User can reset password when forgotten. Resetting password sends an email to the account owner. |
 | FR.1.5      | User can enable "Remember Me" option and stay authenticated for a predefined duration. |
 | FR.1.6      | There is only one type of user, that is standard user. There is no administrative role. |
+| FR.1.7      | User can logout. Logging out safely terminates the current session. |
 
 ### FR.2 Keyword Search
+
+This group of requirements contribute to the main functionality of the web application, that is searching for a keyword within the posts obtained from the given social media platform.
+
 | No | Functional Requirement|
 | :------------- |:-------------|
 | FR.2.1 | User can search for a keyword in free text form and submits it via clicking a submit button from the landing page.      |
 | FR.2.2 | Search box displays suggested search terms after user enters at least three characters into the search area.      |
-| FR.2.3 | Selecting a suggested search term via keyboard or mouse puts that value into the search box. Clicking submit starts the search process.      |
+| FR.2.3 | Suggestion mechanism works based on a dictionary source. Related words are pulled from the selected dictionary and presented to the user as suggested search terms.      |
+| FR.2.4 | 5 suggested terms are displayed for a given keyword at maximum.      |
+| FR.2.5 | Selecting a suggested search term via keyboard or mouse puts that value into the search box. Clicking submit starts the search process.      |
+| FR.2.6 | Search box is located in the landing page in a way that it is easy to find and use for users.     |
+| FR.2.7 | Search term is looked up in the selected social media platform and derived analysis are presented to the user in results screen.     |
 
 ### FR.3 Display Results
+
+Displaying aggregated social media insights to the end user for the entered keyword is the key component of the entire initiative. This is where the web application connects to the external APIs, fetches required data, preprocesses and aggregates it in a way that it is for end users to consume.
+
 | No | Functional Requirement|
 | :------------- |:-------------|
-| FR.3.1 | Upon searching for a topic, user is presented with a list of recent posts for the given subject from last 7 days.      |
-| FR.3.2 | Upon searching for a topic, user is presented with a list of people who are sending most posts for the given subject from last 7 days.      |
-| FR.3.3 | Upon searching for a topic, user is presented with a list of people who are getting the most interaction for the given subject from last 7 days.    |
-| FR.3.4 | Upon searching for a topic, user is presented with a daily line chart showing the count of posts under the given topic from last 7 days.      |
+| FR.3.1 | Connect to external APIs, pull required data.      |
+| FR.3.2 | Preprocess data so that semantically useless parts are eliminated from the textual data.      |
+| FR.3.3 | Do entity linking on the textual data.      |
+| FR.3.4 | Show entities to the end user. Clicking an entity provides more information about the entity by pulling extra information from Wikidata.      |
+| FR.3.5 | Offer a view where a list of recent posts for the given subject from last 7 days is presented in a tabular format.      |
+| FR.3.6 | Offer a view where a list of people who are sending most posts for the given subject from last 7 days is presented in a tabular format.      |
+| FR.3.7 | Offer a view where a list of people who are getting the most interaction for the given subject from last 7 days is presented in a tabular format.    |
+| FR.3.8 | Offer a view where a daily line chart showing the count of posts under the given topic from last 7 days is presented.      |
 
 ### FR.4 Search History
+
+Search History section that will be located inside the landing page gives end users the flexibility of repeating previous searches without having to remember each.
+
 | No | Functional Requirement|
 | :------------- |:-------------|
 | FR.4.1 | User sees last 10 keywords searched by him in the landing page in a tabular format.    |
