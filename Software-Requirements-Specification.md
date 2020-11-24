@@ -69,7 +69,7 @@ The product consists of four main functional activities: authentication and auth
 This group of requirements ensure that authentication and authorization flows satisfy customer requirements.
 
 | Req. # | Requirement | Priority |
-| :------------- |:-------------|:-------------|:-------------|:-------------|
+| :------------- |:-------------|:-------------|
 | FR.1.1      | Unauthenticated usage is not allowed. Every user must have a valid account. | 5 |
 | FR.1.2      | User can create a new account by providing first name, last name, email address and password. New accounts must have a unique email address. | 2 |
 | FR.1.3      | New accounts must use a unique email address. | 5 |
