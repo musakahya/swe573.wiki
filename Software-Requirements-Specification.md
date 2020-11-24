@@ -7,13 +7,9 @@ This document, that is known as Software Requirements Specifications, aims at br
   * [Project scope](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#project-scope)
 
 * [Project Description](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#project-scope)
-  * [Operating environment](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#project-scope)
+  * [System requirements](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#system-requirements)
   * [Consraints](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#constraints)
   * [Assumptions](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#assumptions)
-
-* [External Interface Requirements](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#3-external-interface-requirements)
-  * [User interfaces](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#user-interfaces)
-  * [Software interfaces](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#software-interfaces)
 
 * [Functional Requirements](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#4-functional-requirements)
   * [Authentication and authorization](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#fr1-authentication-and-authorization)
@@ -21,7 +17,12 @@ This document, that is known as Software Requirements Specifications, aims at br
   * [Display results](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#fr3-display-results)
   * [Search history](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#fr4-search-history)
   * [Others](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#fr5-others)
+
 * [Non-functional Requirements](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#5-non-functional-requirements)
+
+* [External Interface Requirements](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#3-external-interface-requirements)
+  * [User interfaces (mockups)](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#user-interfaces)
+  * [Software interfaces](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#software-interfaces)
 
 ## 1. Introduction
 ### Purpose
@@ -31,8 +32,10 @@ People who wants to become more familiar with recent social media interactions f
 ### Project Scope
 It is a web based application that works with authenticated login. A user is able to search for any keyword, and be presented with data that is pulled from the selected social media source, preprocessed and aggregated for quick consumption. User can see and reuse previous search terms.
 ## 2. Project Description
-### Operating Environment
-Project is hosted on AWS. Django framework is used for establishing front and back ends of the application.
+### System requirements
+* Project is hosted on AWS. 
+* Django framework is used for establishing front and back ends of the application. Python > v3.5 is used.
+* PostgreSQL is used as the data storage facility.
 ### Constraints
 * Time limitation: Completion of the project is scheduled to January 20, 2020, which marks the end of the fall semester.
 * Budget limitation: Project needs to be completed within the free-tier usage offered by AWS.
@@ -43,36 +46,8 @@ Project is hosted on AWS. Django framework is used for establishing front and ba
 * There is already customer demand for the end product.
 * User is familiar with the way the selected social media platform works.
 * Maximum traffic is 100 concurrent users and the computing resources are allocated accordingly.
-## 3. External Interface Requirements
-### User Interfaces
 
-Pages that constitute the entire user experience are depicted as follows.
-
-Login Page
-
-![](https://i.ibb.co/0hxyKWJ/login.png)
-
-Home Page
-
-![](https://i.ibb.co/4drQBKP/landing-page.png)
-
-Results Page
-
-![](https://i.ibb.co/zGnH6gq/popular-people.png)
-
-### Software Interfaces
-
-Software components used in the development of this product is presented as follows. The architecture is still in progress.
-
-![](https://i.ibb.co/NWmVTp8/573-Project-Architecture.jpg)
-
-The application is expected to have interaction with the following external APIs:
-
-* Reddit API
-* Wikidata API
-* TagMe API
-
-## 4. Functional Requirements
+## 3. Functional Requirements
 
 The product consists of four main functional activities: authentication and authorization, keyword search, display results, search history. Other requirements that is not represented by a specific category are gathered under "Other" group.
 
@@ -135,7 +110,7 @@ Search History section that will be located inside the landing page gives end us
 | :------------- |:-------------|:-------------|:-------------|:-------------|
 | FR.5.1 | Data is updated in the back end and user view is refreshed on a regular cadence.      | 5 | November 24, 2020 | Musa Kahya |
 
-## 5. Non-functional Requirements
+## 4. Non-functional Requirements
 
 Non-functional requirements are grouped under performance, security, privacy, sustainability and usability categories.
 
@@ -154,3 +129,32 @@ Non-functional requirements are grouped under performance, security, privacy, su
 | NFR.4.4      | Sustainability      | Project is documented with details. | 5 |November 24, 2020 | Musa Kahya |
 | NFR.5.1      | Usability      | Searching is easy and doesn't require user training. | 5 | November 24, 2020 | Musa Kahya |
 | NFR.5.2      | Usability      | Analysis is easy to understand and readable. | 5 | November 24, 2020 | Musa Kahya |
+
+## 5. External Interface Requirements
+### User Interfaces (mockups)
+
+Pages that constitute the entire user experience are depicted as follows.
+
+Login Page
+
+![](https://i.ibb.co/0hxyKWJ/login.png)
+
+Home Page
+
+![](https://i.ibb.co/4drQBKP/landing-page.png)
+
+Results Page
+
+![](https://i.ibb.co/zGnH6gq/popular-people.png)
+
+### Software Interfaces
+
+Software components used in the development of this product is presented as follows. The architecture is still in progress.
+
+![](https://i.ibb.co/NWmVTp8/573-Project-Architecture.jpg)
+
+The application is expected to have interaction with the following external APIs:
+
+* Reddit API
+* Wikidata API
+* TagMe API
