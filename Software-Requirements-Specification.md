@@ -21,7 +21,9 @@ This document, that is known as Software Requirements Specifications, aims at br
 
 * [Non-functional Requirements](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#5-non-functional-requirements)
 
-* [External Interface Requirements](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#3-external-interface-requirements)
+* [Scenarios](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#5-scenarios)
+
+* [External Interface Requirements](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#6-external-interface-requirements)
   * [User interfaces (mockups)](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#user-interfaces)
   * [Software interfaces](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#software-interfaces)
 
@@ -139,7 +141,36 @@ Non-functional requirements are grouped under performance, security, privacy, su
 | NFR.5.1      | Usability      | Searching is easy and doesn't require user training. | 5 | November 24, 2020 | Musa Kahya |
 | NFR.5.2      | Usability      | Analysis is easy to understand and readable. | 5 | November 24, 2020 | Musa Kahya |
 
-## 5. External Interface Requirements
+## 5. Scenarios
+
+This section describes the main user flows that can be performed within the application.
+
+### Scenario 1: Brand new user registers to the application and searches for a keyword
+ 
+1. A brand new user visits the application link and is presented with a login screen
+2. User signs up by clicking Register button from the login screen
+3. After completing the registration process and verifying email address, user is welcomed to the landing page of the application
+4. User searches for a keyword by using the search box in the home page
+5. Results page shows the reports and charts for the given keyword
+
+### Scenario 2: Existing user searches for a new keyword
+ 
+1. An existing user visits the application link and is presented with a login screen
+2. User logs into via providing a valid username and a password
+3. Upon successful login, user is directed to the landing page of the application
+4. User searches for a keyword by using the search box in the home page
+5. Results page shows the reports and charts for the given keyword
+
+### Scenario 3: Existing user repeats a previous search
+ 
+1. An existing user visits the application link and is presented with a login screen
+2. User logs into via providing a valid username and a password
+3. Upon successful login, user is directed to the landing page of the application
+4. User navigates to the Search History section in the landing page
+5. User clicks Repeat button for a search term that was previously used
+6. Results page shows the reports and charts for the given keyword with up to date information
+
+## 6. External Interface Requirements
 ### User Interfaces (mockups)
 
 Pages that constitute the entire user experience are depicted as follows.
