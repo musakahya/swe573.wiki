@@ -27,6 +27,8 @@ This document, that is known as Software Requirements Specifications, aims at br
   * [User interfaces (mockups)](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#user-interfaces)
   * [Software interfaces](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#software-interfaces)
 
+* [References](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#7-references)
+
 ## 1. Introduction
 ### Purpose
 To create a web based application that helps users with finding up to date social media insights for a given keyword in the form of aggregated reports or charts.
@@ -198,3 +200,5 @@ The application is expected to have interaction with the following external APIs
 * Reddit API
 * Wikidata API
 * TagMe API
+
+## 7. References
