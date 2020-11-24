@@ -101,7 +101,7 @@ Displaying aggregated social media insights to the end user for the entered keyw
 | :------------- |:-------------|:-------------|:-------------|:-------------|
 | FR.3.1 | System fetches data from the selected social media platform for the given keyword.      | 5 | November 24, 2020 | Musa Kahya |
 | FR.3.2 | System turns data into easy to consume reports and charts via preprocessing and aggregation.      | 5 | November 24, 2020 | Musa Kahya |
-| FR.3.3 | Show entities to the end user. Clicking an entity provides more information about the entity by pulling extra information from Wikidata.      | 5 | November 24, 2020 | Musa Kahya |
+| FR.3.3 | System identifies and highlights entities in the reports for the end user. Clicking an entity provides more information about the entity by pulling extra information from Wikidata.      | 5 | November 24, 2020 | Musa Kahya |
 | FR.3.4 | Offer a view where a list of recent posts for the given subject from last 7 days is presented in a tabular format.      | 5 | November 24, 2020 | Musa Kahya |
 | FR.3.5 | Offer a view where a list of people who are sending most posts for the given subject from last 7 days is presented in a tabular format.      | 5 | November 24, 2020 | Musa Kahya |
 | FR.3.6 | Offer a view where a list of people who are getting the most interaction for the given subject from last 7 days is presented in a tabular format.    | 5 | November 24, 2020 | Musa Kahya |
