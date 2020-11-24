@@ -71,7 +71,7 @@ This group of requirements ensure that authentication and authorization flows sa
 | Req. # | Requirement | Priority | Last Revision Date| Reviewed By |
 | :------------- |:-------------|:-------------|:-------------|:-------------|
 | FR.1.1      | Unauthenticated usage is not allowed. Every user must have a valid account. | 5 | November 24, 2020 | Musa Kahya |
-| FR.1.2      | User can create a new account. New accounts must have a unique email address. | 2 | November 24, 2020 | Musa Kahya |
+| FR.1.2      | User can create a new account by providing first name, last name, email address and password. New accounts must have a unique email address. | 2 | November 24, 2020 | Musa Kahya |
 | FR.1.3      | New accounts must use a unique email address. | 5 | November 24, 2020 | Musa Kahya |
 | FR.1.4      | User can reset password when forgotten. Resetting password sends an email to the account owner. | 2 | November 24, 2020 | Musa Kahya |
 | FR.1.5      | User can enable "Remember Me" option and stay authenticated for a predefined duration. | 1 | November 24, 2020 | Musa Kahya |
