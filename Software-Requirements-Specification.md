@@ -4,7 +4,7 @@ This document, that is known as Software Requirements Specifications, aims at br
 1. **Introduction:** purpose, intended audience, project scope
 2. **Project Description:** operating environment, constraints, assumptions
 3. **External Interface Requirements:** user interfaces, software interfaces
-4. **Functional Requirements**
+4. **Functional Requirements**: authentication and authorization, keyword search, display results, search history, others
 5. **Non-functional Requirements:** performance, security, quality
 
 ## 1. Introduction
@@ -56,18 +56,43 @@ The application is expected to have interaction with the following external APIs
 
 ## 4. Functional Requirements
 
+Functional requirements are grouped under authentication and authorization, keyword search, search history, reporting and others categories.
+### Authentication and Authorization
 | No | Functional Requirement|
 | :------------- |:-------------|
-| FR1      | User is able to create a new account. New accounts must have a unique email address. |
-| FR2      | User logins with his account. Unauthenticated usage is prevented. |
-| FR3 | User is able to search for a keyword in free text form and submits it via clicking a submit button from the landing page.      |
-| FR4 | User sees previous searches performed by him in the landing page.      |
-| FR5 | User is able to repeat a previous search by selecting it from the landing page and receive up to date analysis for the same search.      |
-| FR6 | Upon searching for a topic, user is presented with a list of recent posts for the given subject from last 7 days.      |
-| FR7 | Upon searching for a topic, user is presented with a list of people who are sending most posts for the given subject from last 7 days.      |
-| FR8 | Upon searching for a topic, user is presented with a list of people who are getting the most interaction for the given subject from last 7 days.    |
-| FR9 | Upon searching for a topic, user is presented with a daily line chart showing the count of posts under the given topic from last 7 days.      |
-| FR10 | Data is updated in the back end and user view is refreshed on a regular cadence.      |
+| FR1      | Unauthenticated usage is not allowed. Every user must have a valid account. |
+| FR2      | User can create a new account. New accounts must have a unique email address. |
+| FR3      | New accounts must use a unique email address. |
+| FR4      | User can reset password when forgotten. Resetting password sends an email to the account owner. |
+| FR5      | User can enable "Remember Me" option and stay authenticated for a predefined duration. |
+| FR6      | There is only one type of user, that is standard user. There is no administrative role. |
+
+### Keyword Search
+| No | Functional Requirement|
+| :------------- |:-------------|
+| FR7 | User can search for a keyword in free text form and submits it via clicking a submit button from the landing page.      |
+| FR8 | Search box displays suggested search terms after user enters at least three characters into the search area.      |
+| FR9 | Selecting a suggested search term via keyboard or mouse puts that value into the search box. Clicking submit starts the search process.      |
+
+### Display Results
+| No | Functional Requirement|
+| :------------- |:-------------|
+| FR10 | Upon searching for a topic, user is presented with a list of recent posts for the given subject from last 7 days.      |
+| FR11 | Upon searching for a topic, user is presented with a list of people who are sending most posts for the given subject from last 7 days.      |
+| FR12 | Upon searching for a topic, user is presented with a list of people who are getting the most interaction for the given subject from last 7 days.    |
+| FR13 | Upon searching for a topic, user is presented with a daily line chart showing the count of posts under the given topic from last 7 days.      |
+
+### Search History
+| No | Functional Requirement|
+| :------------- |:-------------|
+| FR14 | User sees last 10 keywords searched by him in the landing page in a tabular format.    |
+| FR15 | User is able to repeat a previous search by clicking "Repeat" button.    |
+| FR16 | Repeating a previous search starts a fresh search for the given keyword.    |
+
+### Others
+| No | Functional Requirement|
+| :------------- |:-------------|
+| FR17 | Data is updated in the back end and user view is refreshed on a regular cadence.      |
 
 ## 5. Non-functional Requirements
 
