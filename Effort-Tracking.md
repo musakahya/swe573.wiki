@@ -15,3 +15,6 @@ This page demonstrates the weekly effort that is dedicated to the project.
 | 3 | Reorganize GitHub issues |    8 |    software requirements specification|
 | 3 | Prepare mockups |    84 |    software requirements specification|
 | 4 | Prepare SRS file |    159 |    software requirements specification|
+| 5 | Start the Django project |    43 |    development |
+| 5 | Create a PostgreSQL database on AWS |    29 |    development |
+| 5 | Connect Django project to the PostgreSQL database |    26 |    development |
