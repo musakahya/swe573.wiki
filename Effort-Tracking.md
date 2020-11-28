@@ -18,3 +18,5 @@ This page demonstrates the weekly effort that is dedicated to the project.
 | 5 | Start the Django project |    43 |    development |
 | 5 | Create a PostgreSQL database on AWS |    29 |    development |
 | 5 | Connect Django project to the PostgreSQL database |    26 |    development |
+| 5 | Create models, views, and serializers in Django |    15 |    development |
+| 5 | Create a React application as front end |    20 |    development |
