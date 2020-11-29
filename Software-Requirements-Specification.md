@@ -14,7 +14,7 @@ This document, that is known as Software Requirements Specifications, aims at br
 
 * [Functional Requirements](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#3-functional-requirements)
   * [Authentication and authorization](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#fr1-authentication-and-authorization)
-  * [Keyword search](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#fr2-keyword-search)
+  * [Search](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#fr2-search)
   * [Display results](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#fr3-display-results)
   * [Search history](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#fr4-search-history)
   * [Others](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#fr5-others)
@@ -62,7 +62,7 @@ It is a web based application that works with authenticated login. A user is abl
 
 ## 3. Functional Requirements
 
-The product consists of four main functional activities: authentication and authorization, keyword search, display results, search history. Other requirements that is not represented by a specific category are gathered under "Other" group.
+The product consists of four main functional activities: authentication and authorization, search, display results, search history. Other requirements that is not represented by a specific category are gathered under "Other" group.
 
 ### FR.1 Authentication and Authorization
 
@@ -76,7 +76,7 @@ This group of requirements ensure that authentication and authorization flows sa
 | FR.1.4      | User can enable "Remember Me" option and stay authenticated for a predefined duration. | 1 |
 | FR.1.5      | User can logout. Logging out safely terminates the current session. | 3 |
 
-### FR.2 Keyword Search
+### FR.2 Search
 
 This group of requirements contribute to the main functionality of the web application, that is searching for a keyword within the posts obtained from the given social media platform.
 
