@@ -82,14 +82,11 @@ This group of requirements contribute to the main functionality of the web appli
 
 | Req. # | Requirement | Priority |
 | :------------- |:-------------|:-------------|
-| FR.2.1 | User can search for a keyword in free text form and submits it via clicking a submit button from the landing page.      | 5 |
+| FR.2.1 | User can search for a search term in free text form.      | 5 |
 | FR.2.2 | Search box displays suggested search terms after user enters at least three characters into the search area.      | 4 |
-| FR.2.3 | Suggestion mechanism works based on a dictionary source. Related words are pulled from the selected dictionary and presented to the user as suggested search terms.      | 4 |
-| FR.2.4 | 5 suggested terms are displayed for a given keyword at maximum.      | 3 |
-| FR.2.5 | Selecting a suggested search term via keyboard or mouse puts that value into the search box. Clicking submit starts the search process.      | 3 |
-| FR.2.6 | Search box is located in the landing page in a way that it is easy to find and use for users.     | 5 |
-| FR.2.7 | Search term is looked up in the selected social media platform and derived analysis are presented to the user in results screen.     |5 |
-| FR.2.8 | Search box has a placeholder text that shows example search term such as COVID-19.     | 4 |
+| FR.2.3 | Suggestion mechanism works based on a dictionary source. Related words are pulled from the selected dictionary and presented to the user as suggested search terms. 5 suggested terms are displayed for a given search term at maximum.   | 4 |5 |
+| FR.2.4 | Search term is looked up in the selected social media platform and derived analysis are presented to the user in results screen.     |5 |
+| FR.2.5 | Search box has a placeholder text that shows example search term such as COVID-19.     | 4 |
 
 ### FR.3 Display Results
 
@@ -97,12 +94,12 @@ Displaying aggregated social media insights to the end user for the entered keyw
 
 | Req. # | Requirement | Priority |
 | :------------- |:-------------|:-------------|
-| FR.3.1 | System fetches data from the selected social media platform for the given keyword.      | 5 |
+| FR.3.1 | System fetches data from the selected social media platform for the given search term.      | 5 |
 | FR.3.2 | System turns data into easy to consume reports and charts via preprocessing and aggregation.      | 5 |
 | FR.3.3 | System identifies and highlights entities in the reports for the end user. Clicking an entity provides more information about the entity by pulling extra information from Wikidata.      | 5 |
-| FR.3.4 | Offer a view where a list of recent posts for the given subject from last 7 days is presented in a tabular format.      | 5 |
-| FR.3.5 | Offer a view where a list of people who are sending most posts for the given subject from last 7 days is presented in a tabular format.      | 5 |
-| FR.3.6 | Offer a view where a list of people who are getting the most interaction for the given subject from last 7 days is presented in a tabular format.    | 5 |
+| FR.3.4 | Offer a view where a list of recent posts for the given subject from last 7 days is presented.      | 5 |
+| FR.3.5 | Offer a view where a list of people who are sending most posts for the given subject from last 7 days is presented.      | 5 |
+| FR.3.6 | Offer a view where a list of people who are getting the most interaction for the given subject from last 7 days is presented.| 5 |
 | FR.3.7 | Offer a view where a daily line chart showing the count of posts under the given topic from last 7 days is presented.      | 5 |
 
 ### FR.4 Search History
