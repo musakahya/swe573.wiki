@@ -8,7 +8,7 @@ This document, that is known as Software Requirements Specifications, aims at br
 
 * [Project Description](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#project-scope)
   * [System requirements](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#system-requirements)
-  * [Consraints](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#constraints)
+  * [Constraints](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#constraints)
   * [Assumptions](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#assumptions)
   * [Definitions](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#definitions)
 
