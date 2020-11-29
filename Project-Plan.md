@@ -11,3 +11,5 @@
 | 7      | Delivery | Delivery of the software to the customer | January 20, 2021 | Not Started | [Link to issues](https://github.com/musakahya/swe573/milestone/7) |
 
 ## Gantt Chart
+
+![Gantt Chart](https://i.ibb.co/Vq7pvWF/Software-Development.png)
