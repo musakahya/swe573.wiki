@@ -122,21 +122,21 @@ Search History section that will be located inside the landing page gives end us
 
 Non-functional requirements are grouped under performance, security, privacy, sustainability and usability categories.
 
-| Req. # | Category | Requirement | Priority | Last Revision Date| Reviewed By |
-| :------------- | :------------- |:-------------|:-------------|:-------------|:-------------|
-| NFR.1.1      | Performance      | The app is able to serve 100 concurrent users. | 5 | November 24, 2020 | Musa Kahya |
-| NFR.1.2      | Performance      | Site is highly available to users from different regions. | 3 | November 24, 2020 | Musa Kahya |
-| NFR.2.1      | Security      | User credentials are kept safe and encrypted. | 5 | November 24, 2020 | Musa Kahya |
-| NFR.2.2      | Security      | Secret values are not hard coded in the codebase and not shared in GitHub. | 5 | November 24, 2020 | Musa Kahya |
-| NFR.3.1      | Privacy      | Historical data is kept safe and private. | 5 | November 24, 2020 | Musa Kahya |
-| NFR.3.2      | Privacy      | No user can see other user's historical data. | 5 | November 24, 2020 | Musa Kahya |
-| NFR.3.3      | Privacy      | No profiling is done based on the data collected from the social media. | 5 | November 24, 2020 | Musa Kahya |
-| NFR.4.1      | Sustainability      | Database can scale to higher capacity. | 3 | November 24, 2020 | Musa Kahya |
-| NFR.4.2      | Sustainability      | Disaster recovery is planned. | 3 | November 24, 2020 | Musa Kahya |
-| NFR.4.3      | Sustainability      | It is easy to do future deployments. | 4 | November 24, 2020 | Musa Kahya |
-| NFR.4.4      | Sustainability      | Project is documented with details. | 5 |November 24, 2020 | Musa Kahya |
-| NFR.5.1      | Usability      | Searching is easy and doesn't require user training. | 5 | November 24, 2020 | Musa Kahya |
-| NFR.5.2      | Usability      | Analysis is easy to understand and readable. | 5 | November 24, 2020 | Musa Kahya |
+| Req. # | Category | Requirement | Priority | 
+| :------------- | :------------- |:-------------|:-------------|
+| NFR.1.1      | Performance      | The app is able to serve 100 concurrent users. | 5 |
+| NFR.1.2      | Performance      | Site is highly available to users from different regions. | 3 |
+| NFR.2.1      | Security      | User credentials are kept safe and encrypted. | 5 |
+| NFR.2.2      | Security      | Secret values are not hard coded in the codebase and not shared in GitHub. | 5 |
+| NFR.3.1      | Privacy      | Historical data is kept safe and private. | 5 |
+| NFR.3.2      | Privacy      | No user can see other user's historical data. | 5 |
+| NFR.3.3      | Privacy      | No profiling is done based on the data collected from the social media. |
+| NFR.4.1      | Sustainability      | Database can scale to higher capacity. | 3 |
+| NFR.4.2      | Sustainability      | Disaster recovery is planned. | 3 |
+| NFR.4.3      | Sustainability      | It is easy to do future deployments. | 4 |
+| NFR.4.4      | Sustainability      | Project is documented with details. | 5 |
+| NFR.5.1      | Usability      | Searching is easy and doesn't require user training. | 5 |
+| NFR.5.2      | Usability      | Analysis is easy to understand and readable. | 5 |
 
 ## 5. Scenarios
 
