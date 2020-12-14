@@ -22,4 +22,4 @@ This page demonstrates the weekly effort that is dedicated to the project.
 | 5 | Create a React application as front end |    20 |    development |
 | 6 | Frontend: create home page |    156 |    development |
 | 7 | Draw use case diagram |    32 |    software requirements specification |
-| 7 | Draw Gantt chart in Wrike |    27 |    project setup |
+| 7 | Draw Gantt chart in Wrike |    27 |    setup |
