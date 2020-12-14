@@ -16,6 +16,8 @@ This page demonstrates the weekly effort that is dedicated to the project.
 | 3 | Prepare mockups |    84 |    software requirements specification|
 | 4 | Prepare SRS file |    159 |    software requirements specification|
 | 5 | Start the Django project |    43 |    development |
+| 6 | Front end home page development |    153 |    development |
+| 7 | Draw use case diagram |    32 |    software requirements specification |
 | 5 | Create a PostgreSQL database on AWS |    29 |    development |
 | 5 | Connect Django project to the PostgreSQL database |    26 |    development |
 | 5 | Create models, views, and serializers in Django |    15 |    development |
