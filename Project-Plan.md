@@ -12,5 +12,6 @@
 | 8      | Delivery | Delivery of the software to the customer | January 20, 2021 | Not Started | [Link to issues](https://github.com/musakahya/swe573/milestone/7) |
 
 ## Gantt Chart
+Following visual represents the latest version of the Gantt chart that is being maintained via Wrike software. In order to see a closer view, click [here](https://www.wrike.com/frontend/ganttchart/index.html?snapshotId=AHxbT7A1XbOwlivKf4N6jY8Xd6KmMBwS%7CIE2DEOJTGU4TILSTGE3A).
 
-![Gantt Chart](https://i.ibb.co/Vq7pvWF/Software-Development.png)
+![Gantt Chart](https://i.ibb.co/Jt8VvpH/Screenshot-from-2020-12-15-01-51-11.png)
