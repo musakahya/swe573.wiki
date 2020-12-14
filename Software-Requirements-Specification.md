@@ -171,6 +171,8 @@ This section describes the main user flows that can be performed within the appl
 
 ## 6. Use Case Diagram
 
+![](https://i.ibb.co/PQTVCWJ/use-case.png)
+
 ## 7. External Interface Requirements
 ### User Interfaces (mockups)
 
