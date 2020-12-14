@@ -23,6 +23,8 @@ This document, that is known as Software Requirements Specifications, aims at br
 
 * [Scenarios](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#5-scenarios)
 
+* [Use Case Diagram](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#6-use-case-diagram)
+
 * [External Interface Requirements](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#6-external-interface-requirements)
   * [User interfaces (mockups)](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#user-interfaces)
   * [Software interfaces](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#software-interfaces)
@@ -167,7 +169,9 @@ This section describes the main user flows that can be performed within the appl
 5. User clicks Repeat button for a search term that was previously used
 6. Results page shows the reports and charts for the given keyword with up to date information
 
-## 6. External Interface Requirements
+## 6. Use Case Diagram
+
+## 7. External Interface Requirements
 ### User Interfaces (mockups)
 
 Pages that constitute the entire user experience are depicted as follows.
@@ -196,4 +200,4 @@ The application is expected to have interaction with the following external APIs
 * Wikidata API
 * TagMe API
 
-## 7. References
+## 8. References
