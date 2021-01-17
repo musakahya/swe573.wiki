@@ -27,3 +27,4 @@ This page demonstrates the weekly effort that is dedicated to the project.
 | 8 | Frontend: login page |   100  |    development |
 | 8 | Backend: user authentication |    190 |    development |
 | 8 | Docker configuration |    425 |    development |
+| 12 | Organize Github issues |    27 |    setup  |
