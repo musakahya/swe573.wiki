@@ -28,3 +28,6 @@ This page demonstrates the weekly effort that is dedicated to the project.
 | 8 | Backend: user authentication |    190 |    development |
 | 8 | Docker configuration |    425 |    development |
 | 12 | Organize Github issues |    27 |    setup  |
+| 12 | Backend: analyze data for cooccurrence graph |    67 |    development  |
+| 12 | Frontend: create visualization for the cooccurrenge graph |    80 |    development  |
+| 12 | Backend: change the way data is saved and queried |    120 |    development  |
