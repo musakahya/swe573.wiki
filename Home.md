@@ -10,8 +10,8 @@ This wiki is dedicated to SWE 573 class term project. It is used as a project ma
 
 ## Project Management Activities
 
-* [Effort tracking](https://github.com/musakahya/swe573/wiki/Effort-Tracking)
-* [Project plan](https://github.com/musakahya/swe573/wiki/Project-Plan)
+* [Effort Tracking](https://github.com/musakahya/swe573/wiki/Effort-Tracking)
+* [Project Plan](https://github.com/musakahya/swe573/wiki/Project-Plan)
 
 ## Additional Documentation
 
