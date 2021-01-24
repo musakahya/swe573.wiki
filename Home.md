@@ -1,4 +1,4 @@
-This wiki is dedicated to SWE 573 class term project. It is used as a project management and documentation tool. Below is a list of useful links followed by a set of pages where different stages of the project are documented.
+## Project Description
 
 ## Project Deliverables
 
