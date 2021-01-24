@@ -13,7 +13,7 @@ This wiki is dedicated to SWE 573 class term project. It is used as a project ma
 * [Effort Tracking](https://github.com/musakahya/swe573/wiki/Effort-Tracking)
 * [Project Plan](https://github.com/musakahya/swe573/wiki/Project-Plan)
 
-## What did I learn by research?
+## Research Topics
 
 1. [How to use Git?](https://github.com/musakahya/swe573/wiki/Project-Setup): Pre-work is done to kick off the project. This includes discovery of GitHub, Wikidata and social media platforms such as Twitter and Reddit as a potential data source to be used throughout the project.
 
