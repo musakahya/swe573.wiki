@@ -16,16 +16,16 @@
 
 ## Research Topics
 
-1. [How to use Git?](https://github.com/musakahya/swe573/wiki/Research-Topics#how-to-use-git)
+* [How to use Git?](https://github.com/musakahya/swe573/wiki/Research-Topics#how-to-use-git)
 
-2. [What type of questions to ask in a requirements elicitation session?](https://github.com/musakahya/swe573/wiki/Research-Topics#what-type-of-questions-to-ask-in-a-requirements-elicitation-session)
+* [What type of questions to ask in a requirements elicitation session?](https://github.com/musakahya/swe573/wiki/Research-Topics#what-type-of-questions-to-ask-in-a-requirements-elicitation-session)
 
-3. [How to draw a sequence diagram?](https://github.com/musakahya/swe573/wiki/Research-Topics#how-to-draw-a-sequence-diagram)
+* [How to draw a sequence diagram?](https://github.com/musakahya/swe573/wiki/Research-Topics#how-to-draw-a-sequence-diagram)
 
-4. [How to create a database in AWS?](https://github.com/musakahya/swe573/wiki/Research-Topics#how-to-create-a-database-in-aws)
+* [How to create a database in AWS?](https://github.com/musakahya/swe573/wiki/Research-Topics#how-to-create-a-database-in-aws)
 
-5. [How to run React and Django together locally?](https://github.com/musakahya/swe573/wiki/Research-Topics#how-to-run-react-and-django-together-locally)
+* [How to run React and Django together locally?](https://github.com/musakahya/swe573/wiki/Research-Topics#how-to-run-react-and-django-together-locally)
 
-6. [How to draw a graph with React? Which library to use?](https://github.com/musakahya/swe573/wiki/Research-Topics#how-to-run-react-and-django-together-locally)
+* [How to draw a graph with React? Which library to use?](https://github.com/musakahya/swe573/wiki/Research-Topics#how-to-run-react-and-django-together-locally)
 
-7. [How to deploy React + Django app to cloud?](https://github.com/musakahya/swe573/wiki/Research-Topics#how-to-run-react-and-django-together-locally)
+* [How to deploy React + Django app to cloud?](https://github.com/musakahya/swe573/wiki/Research-Topics#how-to-run-react-and-django-together-locally)
