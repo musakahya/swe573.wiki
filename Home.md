@@ -1,4 +1,5 @@
 ## Project Description
+**Social Pill** is designed for people who are curious about what is going on for a specific topic, say Covid-19, on Twitter but do not have enough time to scroll through all tweets one by one. With its user-friendly interface, this tool allows to search for a keyword and be immediately presented with summary charts and insights built on top of Twitter data. That way it saves you from having to ingest considerable number of tweets in order to get just a high-level idea about a topic. What makes it even more powerful is that it works real-time and provides you with the information that you need only in seconds of time.
 
 ## Project Deliverables
 
