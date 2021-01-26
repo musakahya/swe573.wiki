@@ -202,8 +202,8 @@ This is a known issue. Its impact is already minimized in the application, there
 
 ## FAQ
 
-### Further Help
+## Further Help
 
 For further assistance required with Social Pill, read the [system manual document](https://github.com/musakahya/swe573/wiki/System-Manual), use this [GitHub Page](https://github.com/musakahya/swe573) or email to m.musakahya@gmail.com.
 
-### Glossary
+## Glossary
