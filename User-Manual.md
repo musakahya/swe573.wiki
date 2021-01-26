@@ -1,12 +1,11 @@
 ## Table of Content
-* Purpose
-* Audience
-* Guide
-* Troubleshooting
-* FAQ
-* Further Help
-* Glossary
-* Purpose
+* [Purpose](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#purpose)
+* [Audience](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#audience)
+* [Guide](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#guide)
+* [Troubleshooting](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#troubleshooting)
+* [FAQ](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#faq)
+* [Further Help](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#further-help)
+* [Glossary](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#glossary)
 
 ## Purpose
 
@@ -199,6 +198,10 @@ The end-user can terminate the session by clicking Sign Out button from the top 
 **On the home page, spinners keep running forever with no data getting populated in "Your Dashboard" or "My Search History" sections:**
 
 This is a known issue. Its impact is already minimized in the application, therefore an end-user is not expected to come across this issue. However, in case it occurs and becomes a pain point for the user, the way to troubleshoot the problem will be either deleting the cookies of the browser or opening the application in an incognito window.
+
+**The font size in the word cloud is very small because the original search term takes up the most space and pushes others to be represented by quite limited space:**
+
+This is a known issue and already fixed in the first version of the application. In case an end-user still comes across this problem, the suggested way of resolving it starting the application again in a new tab, new window, or in an incognito window. Navigating to the same word cloud screen after the restart should resolve the problem with the original search word being included in the word cloud visualization.
 
 ## FAQ
 
