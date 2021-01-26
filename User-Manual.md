@@ -107,11 +107,92 @@ Tweet details pop-up contains the full version of the text content of the tweet 
 ![](https://i.ibb.co/SQGXwSJ/tweetdetails.png)
 
 ### 8. Hashtags
+
+To navigate to the Hashtags tab, click the Hashtags button from the top menu. It can be understood that the current view is the "Hashtags" view when the Hashtag button looks selected with a purple background as follows.
+
+![](https://i.ibb.co/2NdG1t2/hashtag.png)
+
+The information bar reveals how many tweets are processed in an effort to gather the presented Hashtag information together.
+
+![](https://i.ibb.co/GC2DZhV/hashtags.png)
+
+The bar chart comes next where the top 10 hashtags used in the tweets that include the search term are displayed.
+
+![](https://i.ibb.co/P9FnQRm/Hashtagsgraph.png)
+
+Underneath the bar chart, there is a tabular view that goes beyond only the top 10 hashtags and displays all hashtags used in the processed tweets together with a count that represents how many times they are used.
+
+![](https://i.ibb.co/Rz9fB5y/hashtagstable.png)
+
 ### 9. Mentions
+
+To navigate to the Mentions tab, click the Mentions button from the top menu. It can be understood that the current view is the "Mentions" view when the Mentions button looks selected with a purple background as follows.
+
+![](https://i.ibb.co/SQXqwWf/mentions.png)
+
+The information bar reveals how many tweets are processed in an effort to gather the presented Mentions information together.
+
+![](https://i.ibb.co/Pg1SsWp/mentionsinfo.png)
+
+The bar chart comes next where the top 10 mentions used in the tweets that include the search term are displayed. As the information bar suggests, the mentions can consist of people or organizations that are tagged on these tweets with an @ mention prefix.
+
+![](https://i.ibb.co/gVyBsRq/Mentionstable.png)
+
+Underneath the bar chart, there is a tabular view that goes beyond only the top 10 mentions and displays all mentions used in the processed tweets together with a count that represents how many times they are used.
+
+![](https://i.ibb.co/gZN7gbm/mentionscounts.png)
+
 ### 10. Sentiments
+
+To navigate to the Sentiments tab, click the Sentiments button from the top menu. It can be understood that the current view is the "Sentiments" view when the Sentiments button looks selected with a purple background as follows.
+
+![](https://i.ibb.co/FYn2Nj7/sentiments.png)
+
+The information bar reveals how many tweets are processed in an effort to gather the presented Sentiments information together. It also brings clarity to the sentiment terminology used within the analysis such as positive, neutral, or negative polarity.
+
+![](https://i.ibb.co/rm1FYH1/sentimentsinfo.png)
+
+Underneath the information bar, the chart that is located on the left-hand side is a high-level, aggregated pie chart representation of the sentiments of all tweets processed. It is aimed at providing the end-user with a quick idea about the distribution of different sentiments across all tweets. Percentages that represent each category always add up to 10, which means that there is no other sentiment category than the three sentiments given in the chart.
+
+![](https://i.ibb.co/tQgnRm8/sentimentspie.png)
+
+On the right-hand side of the page, there is a table that shows the polarity, or sentiment score in other words, at an individual tweet level. This information is useful when analyzing a tweet and comparing its actual sentiment level with the score predicted by the algorithm.
+
+![](https://i.ibb.co/FHyFj13/sentimentstable.png)
+
 ### 11. Word Cloud
+
+To navigate to the Word Cloud tab, click the Word Cloud button from the top menu. It can be understood that the current view is the "Word Cloud" view when the Word Cloud button looks selected with a purple background as follows.
+
+![](https://i.ibb.co/PrpfwLZ/wordcloud.png)
+
+The information bar reveals how many tweets are processed in an effort to gather the presented Word Cloud information together.
+
+![](https://i.ibb.co/09nP67v/wordcloudinfo.png)
+
+As explained in the information bar, word cloud consists of top words that are used across tweets that include the search term. The search term is excluded from the word cloud in order to ensure that the word cloud provides enough and healthy information with the words that are used together with the original keyword.
+
+![](https://i.ibb.co/18PXK4T/wordclouditself.png)
+
 ### 12. Bigram Graph
+
+To navigate to the Bigram tab, click the Bigram button from the top menu. It can be understood that the current view is the "Bigram" view when the Bigram button looks selected with a purple background as follows.
+
+![](https://i.ibb.co/CBdcC4T/bigram.png)
+
+The information bar reveals how many tweets are processed in an effort to gather the presented Bigram information together.
+
+![](https://i.ibb.co/F324Ltr/bigraminfo.png)
+
+As the information bar states, the bigram graph consists of the most frequently used consecutive words that come before/after each other and the relationships between them. Hovering on a node displays the nodes that are in a relationship with it.
+
+![](https://i.ibb.co/9pTCSqK/bigramgraph.png)
+
 ### 13. Logout
+
+The end-user can terminate the session by clicking Sign Out button from the top right corner of the application. That clears the session cookie from the browser and ensures termination of the session safely.
+
+![](https://i.ibb.co/C8DTKSX/signout.png)
 
 ## Troubleshooting
 
