@@ -196,8 +196,14 @@ The end-user can terminate the session by clicking Sign Out button from the top 
 
 ## Troubleshooting
 
+**On the home page, spinners keep running forever with no data getting populated in "Your Dashboard" or "My Search History" sections:**
+
+This is a known issue. Its impact is already minimized in the application, therefore an end-user is not expected to come across this issue. However, in case it occurs and becomes a pain point for the user, the way to troubleshoot the problem will be either deleting the cookies of the browser or opening the application in an incognito window.
+
 ## FAQ
 
 ### Further Help
+
+For further assistance required with Social Pill, read the [system manual document](https://github.com/musakahya/swe573/wiki/System-Manual), use this [GitHub Page](https://github.com/musakahya/swe573) or email to m.musakahya@gmail.com.
 
 ### Glossary
