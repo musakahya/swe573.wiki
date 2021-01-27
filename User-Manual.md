@@ -1,7 +1,12 @@
 ## Table of Content
 * [Purpose](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#purpose)
 * [Audience](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#audience)
-* [Guide](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#guide)
+* [Guide: Application](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#guide)
+* [Guide: Data and Analysis](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#guide)
+  * [Data Source](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#guide) 
+  * [Analysis of Data](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#guide) 
+  * [Example Analysis and Interpretation](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#guide) 
+  * [Algorithms Used](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#guide) 
 * [Troubleshooting](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#troubleshooting)
 * [FAQ](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#faq)
 * [Further Help](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#further-help)
