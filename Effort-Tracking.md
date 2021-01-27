@@ -92,3 +92,9 @@ Task           | Duration (minutes)  | Type of Work (based on labels)  |
 Task           | Duration (minutes)  | Type of Work (based on labels)  |
 |:-------------| :-----|:-----|
 | Deployment |    1200 |    setup, deployment  |
+
+### Week 15
+
+Task           | Duration (minutes)  | Type of Work (based on labels)  |
+|:-------------| :-----|:-----|
+| Prepare user manual |    205 |    documentation |
