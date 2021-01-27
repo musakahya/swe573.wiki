@@ -90,3 +90,26 @@ Home Page
 
 Results Page
 
+## UML Diagrams
+
+This section studies the Social Pill application with the help of structural and behavioral UML diagrams. Class and deployment diagrams are used from the structural diagrams category while use case and sequence diagrams are the ones that represent the behavioral category.
+
+### Structural: Class Diagrams
+
+### Structural: Deployment Diagram
+
+### Behavioral: Sequence Diagrams
+
+The sequence diagram is selected to represent two different behavioral processes where each of which is of critical importance to the functioning of the application. With the selection of the sequence diagram type, it is aimed that the interaction between different parts of the application and the end-user are laid out clearly. In this context, the first diagram demonstrates how the application behaves during a login event where the second diagram visualizes the process of triggering a new search with the Twitter data.
+
+**Diagram 1: Login** 
+
+![](https://i.ibb.co/KzYmxh3/Sequence-Login.png)
+
+**Diagram 2: Search**
+
+### Behavioral: Use Case Diagram
+
+This document utilizes use case diagrams in order to provide a high-level view that shows what significant actions a user can perform within the application. This type of diagrams is found to be useful to articulate the variety of actions that the system offers and the interrelations between the user and actions, and also different actions.
+
+![](https://camo.githubusercontent.com/77820efb653b3630fb7a20de95dbf391d877bdf369b697e7c01a99a80aebf335/68747470733a2f2f692e6962622e636f2f5051545643574a2f7573652d636173652e706e67)
