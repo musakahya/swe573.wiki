@@ -12,10 +12,7 @@
 * [Interface Design](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#further-help)
   * [Mockups](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#purpose)
   * [Final Views](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#purpose)
-* [Component Design](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#faq)
-* [Data Design](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#troubleshooting)
-  * [Data Description](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#purpose)
-  * [Data Dictionary](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#purpose)
+* [UML Diagrams](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#faq)
 
 ## Introduction
 ### Purpose
