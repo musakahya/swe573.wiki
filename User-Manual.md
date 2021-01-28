@@ -198,16 +198,6 @@ The end-user can terminate the session by clicking Sign Out button from the top 
 
 ![](https://i.ibb.co/C8DTKSX/signout.png)
 
-## Troubleshooting
-
-**On the home page, spinners keep running forever with no data getting populated in "Your Dashboard" or "My Search History" sections:**
-
-This is a known issue. Its impact is already minimized in the application, therefore an end-user is not expected to come across this issue. However, in case it occurs and becomes a pain point for the user, the way to troubleshoot the problem will be either deleting the cookies of the browser or opening the application in an incognito window.
-
-**The font size in the word cloud is very small because the original search term takes up the most space and pushes others to be represented by quite limited space:**
-
-This is a known issue and already fixed in the first version of the application. In case an end-user still comes across this problem, the suggested way of resolving it starting the application again in a new tab, new window, or in an incognito window. Navigating to the same word cloud screen after the restart should resolve the problem with the original search word being included in the word cloud visualization.
-
 ## Guide: Data and Analysis
 
 While the previous section is dedicated to explaining how to use the application and how it works, this part puts an extensive focus on how the data that feeds the entire application is obtained, processed, and presented back to the user. Considering that the nature of this application and what it offers heavily rely on the quality and quantity of the data, providing the reader with these details serve well the purpose of this user manual.
@@ -231,10 +221,24 @@ There are 6 main reports that can be obtained from the Social Pill application: 
 
 **Mentions**: It is a report that shows the most frequently used mentions within the tweets that are displayed in the Tweets section. While the top 10 mentions are presented in a bar chart, the remaining ones are listed in a tabular view. The original search term is not removed between the mentions intentionally considering that the end-user may be willing to see how many times the given search term is used as a mention. Mentions are obtained from the entities that Twitter provides with its v2 API version.
  
-**Sentiments**:
+**Sentiments**: This is where every single tweet is analyzed from a perspective of sentiment or feeling that it expresses. Sentiment levels are expressed with numbers that fall between 1 and -1. Here, 1 represents the positive end, -1 represents the negative end and 0 means that the tweet sounds neutral. The report consists of two elements where the chart that is on the left-hand side of the page shows an aggregated view of the sentiments expressed in all tweets that are displayed in the Tweets tab. On the right-hand side, there is a table that reveals the polarity number for each tweet so that the user is able to see the reported sentiment number at an individual tweet level. Here, considering that the sentiment analysis logic is outsourced from a Python library called TextBlob, individual polarity numbers are expected to encourage the end-user with comparing the given value with the actual sentiment that is perceived by a human and be able to have an overall estimate about the healthiness of the sentiment prediction. This act of approaching the sentiment values with a sense of suspicion is the suggested behavior when the current advancement level of the sentiment estimation is taken into consideration. It is also known that sentiments may be perceived differently based on the given context. Therefore, the end-user is recommended to consume this information after running it by a self-validation mechanism.
+
+**Word Cloud:** This report consists of one graphical representation that visualizes the most used 100 words that are used in the tweets listed in the Tweets section. The font size of the word increases in parallel to how frequently it is used within the given set of tweets. The more frequent a word is, the more space it gets in the word cloud visualization. Here, it is also worth noting that the original search term is excluded from the word cloud knowing that its existence pushes all other words to be represented by relatively smaller font sizes.
+
+**Bigram Co-occurrence Graph:** The word bigram stands for two words that are used consecutively in a given text. In this case, the bigram that is of interest to this document finds all of the 2-words that are used together, identify which ones are used together more frequently, and creates a relationship diagram between them. That way it becomes possible to 1) see which words are used most in bigrams and 2) how words from different bigrams relate with each other and how widely they are also used with words from a different set of bigrams. The main benefit that this representation provides to the user is a network of words that constitute the main linguistic context that is built by the tweets sent for the given search term. To be more specific with explaining how the bigram works, the nodes that are seen in the graph stand for words coming from the selected set of bigrams where the edges between nodes demonstrate which words are used together in those bigrams. If any word in any given bigram graph becomes the center of the attention, that it can be accepted as a good sign that the word carries important meaning for the context of the selected topic.
 
 ### Example Analysis and Interpretation
 ### Algorithms Used
+
+## Troubleshooting
+
+**On the home page, spinners keep running forever with no data getting populated in "Your Dashboard" or "My Search History" sections:**
+
+This is a known issue. Its impact is already minimized in the application, therefore an end-user is not expected to come across this issue. However, in case it occurs and becomes a pain point for the user, the way to troubleshoot the problem will be either deleting the cookies of the browser or opening the application in an incognito window.
+
+**The font size in the word cloud is very small because the original search term takes up the most space and pushes others to be represented by quite limited space:**
+
+This is a known issue and already fixed in the first version of the application. In case an end-user still comes across this problem, the suggested way of resolving it starting the application again in a new tab, new window, or in an incognito window. Navigating to the same word cloud screen after the restart should resolve the problem with the original search word being included in the word cloud visualization.
 
 ## FAQ
 
