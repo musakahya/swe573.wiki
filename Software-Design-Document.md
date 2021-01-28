@@ -104,9 +104,11 @@ The sequence diagram is selected to represent two different behavioral processes
 
 **Diagram 1: Login** 
 
-![](https://i.ibb.co/KzYmxh3/Sequence-Login.png)
+![](https://i.ibb.co/TMgQM9Q/Blank-diagram-1.png)
 
 **Diagram 2: Search**
+
+![](https://i.ibb.co/D80pzVH/Sequence-Diagram-Search.png)
 
 ### Behavioral: Use Case Diagram
 
