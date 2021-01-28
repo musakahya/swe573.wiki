@@ -102,6 +102,8 @@ This section studies the Social Pill application with the help of structural and
 
 ### Behavioral: Activity Diagrams
 
+![](https://i.ibb.co/026XqNC/System-Context-2.png)
+
 ### Behavioral: Sequence Diagrams
 
 The sequence diagram is selected to represent two different behavioral processes where each of which is of critical importance to the functioning of the application. With the selection of the sequence diagram type, it is aimed that the interaction between different parts of the application and the end-user are laid out clearly. In this context, the first diagram demonstrates how the application behaves during a login event where the second diagram visualizes the process of triggering a new search with the Twitter data.
