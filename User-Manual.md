@@ -34,7 +34,7 @@ There are also items that are out of the scope for this user manual which mostly
 * Preprocessing of tweets
 * Technical details of how the program works
 
-## Guide
+## Guide: Application
 
 This section of the manual is organized around the set of activities that an end-user can perform while experimenting with Social Pill. The activities are presented in an ordered fashion that provides the reader with an understanding of the flow of the application that starts from the very beginning, where the end-user signs in to the application, to the very end where all of the available functionalities are experienced by the end-user.
 
@@ -207,6 +207,34 @@ This is a known issue. Its impact is already minimized in the application, there
 **The font size in the word cloud is very small because the original search term takes up the most space and pushes others to be represented by quite limited space:**
 
 This is a known issue and already fixed in the first version of the application. In case an end-user still comes across this problem, the suggested way of resolving it starting the application again in a new tab, new window, or in an incognito window. Navigating to the same word cloud screen after the restart should resolve the problem with the original search word being included in the word cloud visualization.
+
+## Guide: Data and Analysis
+
+While the previous section is dedicated to explaining how to use the application and how it works, this part puts an extensive focus on how the data that feeds the entire application is obtained, processed, and presented back to the user. Considering that the nature of this application and what it offers heavily rely on the quality and quantity of the data, providing the reader with these details serve well the purpose of this user manual.
+
+### Data Source
+Social Pill uses Twitter API v2 as its main data source. Tweets that are obtained from this source are also saved into the application database, and used across the application; however, the entry point for any tweet always stays the same: Twitter.
+
+There are two filters that are used while querying the data from the given source:
+* Language is always English.
+* Retweets are always excluded.
+
+The application already contains data starting from January 17 and it keeps saving every new tweet searched by the user. Currently, it contains 10000 tweets from various topics.
+
+### Analysis of Data
+
+There are 6 main reports that can be obtained from the Social Pill application: Tweets, Hashtags, Mentions, Sentiments, Word Cloud, and Bigram Co-occurrence Graph. While the first three reports are more of a straight-through reporting on the Twitter data without requiring much analytical effort, the remaining three are products of considerably complicated data cleaning and analysis activities. The rest of this subsection is dedicated to introducing every section in detail so that the user of the reports is provided with a clear understanding with respect to which reports offer what value.
+
+**Tweets:** This report is designed to display raw tweets to the end-user in descending order by the tweet date. It helps the end-user with getting visibility on the underlying data that goes into other reports. The report also offers to expand a tweet and see the count of favorites and retweets it received.
+
+**Hashtags**: It is a report that shows the most frequently used hashtags within the tweets that are displayed in the Tweets section. While the top 10 hashtags are presented in a bar chart, the remaining ones are listed in a tabular view. The original search term is not removed between the hashtags intentionally considering that the end-user may be willing to see how many times the given search term is used as a hashtag. Hashtags are obtained from the entities that Twitter provides with its v2 API version.
+
+**Mentions**: It is a report that shows the most frequently used mentions within the tweets that are displayed in the Tweets section. While the top 10 mentions are presented in a bar chart, the remaining ones are listed in a tabular view. The original search term is not removed between the mentions intentionally considering that the end-user may be willing to see how many times the given search term is used as a mention. Mentions are obtained from the entities that Twitter provides with its v2 API version.
+ 
+**Sentiments**:
+
+### Example Analysis and Interpretation
+### Algorithms Used
 
 ## FAQ
 
