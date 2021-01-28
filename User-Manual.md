@@ -88,7 +88,7 @@ After covering every use case on the home page, now it's time to go to the resul
 
 The result is made available to the end-user immediately after hitting the Enter key with a valid keyword provided in the search box area of the home page. As mentioned, results are represented with the help of different sections, which are tweets, hashtags, mentions, sentiments, word cloud, and the co-occurrence bigram graph in the order they are located on the page. Subsequent sections will provide details with respect to each one of these sections.
 
-### 7. Tweets
+### 8. Tweets
 
 The tweets tab is active when it is shown as selected.
 
@@ -110,7 +110,7 @@ Tweet details pop-up contains the full version of the text content of the tweet 
 
 ![](https://i.ibb.co/SQGXwSJ/tweetdetails.png)
 
-### 8. Hashtags
+### 9. Hashtags
 
 To navigate to the Hashtags tab, click the Hashtags button from the top menu. It can be understood that the current view is the "Hashtags" view when the Hashtag button looks selected with a purple background as follows.
 
@@ -128,7 +128,7 @@ Underneath the bar chart, there is a tabular view that goes beyond only the top 
 
 ![](https://i.ibb.co/Rz9fB5y/hashtagstable.png)
 
-### 9. Mentions
+### 10. Mentions
 
 To navigate to the Mentions tab, click the Mentions button from the top menu. It can be understood that the current view is the "Mentions" view when the Mentions button looks selected with a purple background as follows.
 
@@ -146,7 +146,7 @@ Underneath the bar chart, there is a tabular view that goes beyond only the top 
 
 ![](https://i.ibb.co/gZN7gbm/mentionscounts.png)
 
-### 10. Sentiments
+### 11. Sentiments
 
 To navigate to the Sentiments tab, click the Sentiments button from the top menu. It can be understood that the current view is the "Sentiments" view when the Sentiments button looks selected with a purple background as follows.
 
@@ -164,7 +164,7 @@ On the right-hand side of the page, there is a table that shows the polarity, or
 
 ![](https://i.ibb.co/FHyFj13/sentimentstable.png)
 
-### 11. Word Cloud
+### 12. Word Cloud
 
 To navigate to the Word Cloud tab, click the Word Cloud button from the top menu. It can be understood that the current view is the "Word Cloud" view when the Word Cloud button looks selected with a purple background as follows.
 
@@ -178,7 +178,7 @@ As explained in the information bar, word cloud consists of top words that are u
 
 ![](https://i.ibb.co/18PXK4T/wordclouditself.png)
 
-### 12. Bigram Graph
+### 13. Bigram Graph
 
 To navigate to the Bigram tab, click the Bigram button from the top menu. It can be understood that the current view is the "Bigram" view when the Bigram button looks selected with a purple background as follows.
 
@@ -192,7 +192,7 @@ As the information bar states, the bigram graph consists of the most frequently 
 
 ![](https://i.ibb.co/9pTCSqK/bigramgraph.png)
 
-### 13. Logout
+### 14. Logout
 
 The end-user can terminate the session by clicking Sign Out button from the top right corner of the application. That clears the session cookie from the browser and ensures termination of the session safely.
 
