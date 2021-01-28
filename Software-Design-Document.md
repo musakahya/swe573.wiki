@@ -100,7 +100,7 @@ This section studies the Social Pill application with the help of structural and
 
 ### Structural: Class Diagrams
 
-### Behavioral: Activity Diagrams
+### Behavioral: Activity Diagram
 
 ![](https://i.ibb.co/026XqNC/System-Context-2.png)
 
