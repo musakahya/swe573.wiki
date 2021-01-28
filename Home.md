@@ -5,7 +5,7 @@
 
 * [Requirements](https://github.com/musakahya/swe573/wiki/Effort-Tracking)
 * [Design (Software & Mockups)](https://github.com/musakahya/swe573/wiki/Software-Design-Document)
-* [System Manual](https://github.com/musakahya/swe573/wiki/Effort-Tracking)
+* [System Manual](https://github.com/musakahya/swe573/wiki/System-Manual)
 * [User Manual](https://github.com/musakahya/swe573/wiki/User-Manual)
 * [Test Results](https://github.com/musakahya/swe573/wiki/Effort-Tracking)
 
