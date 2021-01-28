@@ -92,13 +92,15 @@ Results Page
 
 ## UML Diagrams
 
-This section studies the Social Pill application with the help of structural and behavioral UML diagrams. Class and deployment diagrams are used from the structural diagrams category while use case and sequence diagrams are the ones that represent the behavioral category.
+This section studies the Social Pill application with the help of structural and behavioral UML diagrams. Class and deployment diagrams are used from the structural diagrams category while sequence, use case, and activity diagrams are the ones that represent the behavioral category.
 
 ### Structural: Class Diagrams
 
 ### Structural: Deployment Diagram
 
 ![](https://i.ibb.co/MZjkdPm/System-Context.png)
+
+### Behavioral: Activity Diagrams
 
 ### Behavioral: Sequence Diagrams
 
