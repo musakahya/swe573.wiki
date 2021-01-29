@@ -8,7 +8,6 @@
   * [Example Analysis and Interpretation](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#guide) 
   * [Algorithms Used](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#guide) 
 * [Troubleshooting](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#troubleshooting)
-* [FAQ](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#faq)
 * [Further Help](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#further-help)
 * [Glossary](https://github.com/musakahya/swe573/wiki/User-Manual/_edit#glossary)
 
@@ -240,10 +239,6 @@ This is a known issue. Its impact is already minimized in the application, there
 
 This is a known issue and already fixed in the first version of the application. In case an end-user still comes across this problem, the suggested way of resolving it starting the application again in a new tab, new window, or in an incognito window. Navigating to the same word cloud screen after the restart should resolve the problem with the original search word being included in the word cloud visualization.
 
-## FAQ
-
 ## Further Help
 
-For further assistance required with Social Pill, read the [system manual document](https://github.com/musakahya/swe573/wiki/System-Manual), use this [GitHub Page](https://github.com/musakahya/swe573) or email to m.musakahya@gmail.com.
-
-## Glossary
+For further assistance required with Social Pill, read the [system manual document](https://github.com/musakahya/swe573/wiki/System-Manual), use this [GitHub Page](https://github.com/musakahya/swe573) or email to m.musakahya@gmail.com
