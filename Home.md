@@ -13,6 +13,7 @@
 
 * [Effort Tracking](https://github.com/musakahya/swe573/wiki/Effort-Tracking)
 * [Project Plan](https://github.com/musakahya/swe573/wiki/Project-Plan)
+* [Git Statistics](https://github.com/musakahya/swe573/wiki/Git-Statistics)
 
 ## Research Topics
 
