@@ -41,7 +41,7 @@ Task           | Duration (minutes)  | Type of Work (based on labels)  |
 ### Week 6 (156 mins)
 Task           | Duration (minutes)  | Type of Work (based on labels)  |
 |:-------------| :-----|:-----|
-| Frontend: create home page |    156 |    development |
+| Create home page |    156 |    development |
 
 ### Week 7 (59 mins)
 Task           | Duration (minutes)  | Type of Work (based on labels)  |
@@ -53,25 +53,30 @@ Task           | Duration (minutes)  | Type of Work (based on labels)  |
 
 Task           | Duration (minutes)  | Type of Work (based on labels)  |
 |:-------------| :-----|:-----|
-| Frontend: home page and results page |    330 |    development |
-| Frontend: login page |   100  |    development |
-| Backend: user authentication |    190 |    development |
+| Results page |    330 |    development |
+| Login page |   100  |    development |
+| User authentication |    190 |    development |
 | Docker configuration |    425 |    development |
 
-### Week 9
+### Week 9 (410 mins)
 
 Task           | Duration (minutes)  | Type of Work (based on labels)  |
 |:-------------| :-----|:-----|
+| Setup Twitter API |    90 |    development  |
+| Tweets, hashtags, and mentions |    320    |    development  |
 
-### Week 10
-
-Task           | Duration (minutes)  | Type of Work (based on labels)  |
-|:-------------| :-----|:-----|
-
-### Week 11
+### Week 10 (315 mins)
 
 Task           | Duration (minutes)  | Type of Work (based on labels)  |
 |:-------------| :-----|:-----|
+| Word cloud  |    110|    development  |
+| Sentiment Analysis  |    205  |    development  |
+
+### Week 11 (220 mins)
+
+Task           | Duration (minutes)  | Type of Work (based on labels)  |
+|:-------------| :-----|:-----|
+| Bigram Co-occurrence  |    220   |    development  |
 
 ### Week 12 (294 mins)
 
@@ -79,21 +84,23 @@ Task           | Duration (minutes)  | Type of Work (based on labels)  |
 |:-------------| :-----|:-----|
 | Organize Github issues |    27 |    setup  |
 | Backend: analyze data for cooccurrence graph |    67 |    development  |
-| Frontend: create visualization for the cooccurrenge graph |    80 |    development  |
+| Frontend: create a visualization for the co-occurrence graph |    80 |    development  |
 | Backend: change the way data is saved and queried |    120 |    development  |
 
-### Week 13
+### Week 13 (575 mins)
 
 Task           | Duration (minutes)  | Type of Work (based on labels)  |
 |:-------------| :-----|:-----|
+| Fine tuning |    320    |    development  |
+| Deployment |    255    |    setup, deployment  |
 
-### Week 14
+### Week 14 (1200 mins)
 
 Task           | Duration (minutes)  | Type of Work (based on labels)  |
 |:-------------| :-----|:-----|
 | Deployment |    1200 |    setup, deployment  |
 
-### Week 15
+### Week 15 (1202 mins)
 
 Task           | Duration (minutes)  | Type of Work (based on labels)  |
 |:-------------| :-----|:-----|
@@ -101,3 +108,4 @@ Task           | Duration (minutes)  | Type of Work (based on labels)  |
 | Prepare system manual |    60 |    documentation |
 | Prepare software design document |    410 |    documentation |
 | Organize software requirements specification files |    190 |    documentation |
+| Fixing bugs|    278 |    setup, deployment  |
