@@ -1,8 +1,9 @@
 This document, which is known as Software Requirements Specifications, aims at bringing clarity to the details of the software to be built. It starts with an introduction of the project and extends its scope to cover functional and non-functional requirements that the final product is expected to satisfy.
 
-What is introduced new in the second iteration of the SRS file is as follows:
+What is changed in the second iteration of the SRS file is as follows:
 
-* 
+* Grammatical improvements
+* Updates in the "Display Results" requirements
 
 ## Table of Contents
 * [Introduction](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#1-introduction)
@@ -39,19 +40,19 @@ What is introduced new in the second iteration of the SRS file is as follows:
 ### Purpose
 To create a web based application that helps users with finding up to date social media insights for a given keyword in the form of aggregated reports or charts.
 ### Intended Audience
-People who wants to become more familiar with recent social media interactions for a given keyword, but do not have enough time to scan all entries one by one.
+People who want to become more familiar with recent social media interactions for a given keyword, but do not have enough time to scan all entries one by one.
 ### Project Scope
-It is a web based application that works with authenticated login. A user is able to search for any keyword, and be presented with data that is pulled from the selected social media source, preprocessed and aggregated for quick consumption. User can see and reuse previous search terms.
+It is a web based application that works with authenticated login. A user is able to search for any keyword and be presented with data that is pulled from the selected social media source, preprocessed, and aggregated for quick consumption. Users can see and reuse previous search terms.
 ## 2. Project Description
 ### System requirements
 * Project is hosted on AWS. 
 * Django framework is used for establishing front and back ends of the application. Python > v3.5 is used.
 * PostgreSQL is used as the data storage facility.
 ### Constraints
-* Time limitation: Completion of the project is scheduled to January 20, 2020, which marks the end of the fall semester.
-* Budget limitation: Project needs to be completed within the free-tier usage offered by AWS.
+* Time limitation: Completion of the project is scheduled for January 20, 2020, which marks the end of the fall semester.
+* Budget limitation: The project needs to be completed within the free-tier usage offered by AWS.
 * Data privacy limitation: No user profiling is allowed. The application must satisfy the terms of usage of the selected social media platform.
-* Technology constraint: Project is to be developed with Python Django framework.
+* Technology constraint: Project is to be developed with the Python Django framework.
 ### Assumptions
 * Application is web based.
 * There is already customer demand for the end product.
@@ -61,8 +62,8 @@ It is a web based application that works with authenticated login. A user is abl
 * **Priority**: Same priority scale is used throughout this file. 
 
   * 5 indicates that the given item is of critical importance to the success of the project and can not be left out.
-  * 4 stands for an item that is important to the project success and its inclusion is highly encourage.
-  * 3 means that the item is a nice to have and project can still satisfy business requirements without its existence.
+  * 4 stands for an item that is important to the project success and its inclusion is highly encouraged.
+  * 3 means that the item is nice to have and the project can still satisfy business requirements without its existence.
   * 2 is for describing a low priority nice to have item, that contributes to the project, but may not be included in the first iteration. 
   * 1 priority level indicates that the item's contribution to the project is minimal and should be omitted at the beginning of the project.
 
@@ -72,13 +73,13 @@ The product consists of four main functional activities: authentication and auth
 
 ### FR.1 Authentication and Authorization
 
-This group of requirements ensure that authentication and authorization flows satisfy customer requirements.
+This group of requirements ensures that authentication and authorization flow satisfy customer requirements.
 
 | Req. # | Requirement | Priority |
 | :------------- |:-------------|:-------------|
-| FR.1.1      | User can login with a valid email address and password. | 5 |
+| FR.1.1      | User can log in with a valid email address and password. | 5 |
 | FR.1.2      | User can create a new account by providing first name, last name, email address and password. New accounts must have a unique email address. | 4 |
-| FR.1.3      | User can reset password when forgotten. Resetting password sends an email to the account owner. | 4 |
+| FR.1.3      | User can reset password when forgotten. Resetting the password sends an email to the account owner. | 4 |
 | FR.1.4      | User can enable "Remember Me" option and stay authenticated for a predefined duration. | 1 |
 | FR.1.5      | User can logout. Logging out safely terminates the current session. | 3 |
 
@@ -89,14 +90,14 @@ This group of requirements contribute to the main functionality of the web appli
 | Req. # | Requirement | Priority |
 | :------------- |:-------------|:-------------|
 | FR.2.1 | User can search for a search term in free text form.      | 5 |
-| FR.2.2 | Search box displays suggested search terms after user enters at least three characters into the search area.      | 4 |
+| FR.2.2 | Search box displays suggested search terms after the user enters at least three characters into the search area.      | 4 |
 | FR.2.3 | Suggestion mechanism works based on a dictionary source. Related words are pulled from the selected dictionary and presented to the user as suggested search terms. 5 suggested terms are displayed for a given search term at maximum.   | 4 |5 |
 | FR.2.4 | Search term is looked up in the selected social media platform and derived analysis are presented to the user in results screen.     |5 |
 | FR.2.5 | Search box has a placeholder text that shows example search term such as COVID-19.     | 4 |
 
 ### FR.3 Display Results
 
-Displaying aggregated social media insights to the end user for the entered keyword is the key component of the entire initiative. This is where the web application connects to the external APIs, fetches required data, preprocesses and aggregates it in a way that it is for end users to consume.
+Displaying aggregated social media insights to the end user for the entered keyword is the key component of the entire initiative. This is where the web application connects to the external APIs, fetches required data, preprocesses, and aggregates it in a way that it is for end users to consume.
 
 | Req. # | Requirement | Priority |
 | :------------- |:-------------|:-------------|
@@ -112,12 +113,12 @@ Displaying aggregated social media insights to the end user for the entered keyw
 
 ### FR.4 Search History
 
-Search History section that will be located inside the landing page gives end users the flexibility of repeating previous searches without having to remember each.
+The search history section that will be located inside the landing page gives end users the flexibility of repeating previous searches without having to remember each.
 
 | Req. # | Requirement | Priority |
 | :------------- |:-------------|:-------------|
 | FR.4.1 | System saves all search actions performed by the user.    | 5 |
-| FR.4.2 | User sees the last 10 keywords searched by him/her in the landing page in a tabular format.    | 5 |
+| FR.4.2 | User sees the last 10 keywords searched by him/her on the landing page in a tabular format.    | 5 |
 | FR.4.3 | User is able to repeat a previous search by clicking the "Repeat" button.    | 5 |
 | FR.4.4 | Repeating a previous search starts a fresh search for the given keyword.    | 5 |
 
