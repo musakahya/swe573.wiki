@@ -1,6 +1,6 @@
 This document, which is known as Software Requirements Specifications, aims at bringing clarity to the details of the software to be built. It starts with an introduction of the project and extends its scope to cover functional and non-functional requirements that the final product is expected to satisfy.
 
-What is changed in the second iteration of the SRS file is as follows:
+What is changed with the second iteration of the SRS file is as follows:
 
 * Grammatical improvements
 * Updates in the "Display Results" requirements
