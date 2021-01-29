@@ -97,6 +97,7 @@ Task           | Duration (minutes)  | Type of Work (based on labels)  |
 
 Task           | Duration (minutes)  | Type of Work (based on labels)  |
 |:-------------| :-----|:-----|
-| Prepare user manual |    205 |    documentation |
+| Prepare user manual |    270 |    documentation |
 | Prepare system manual |    60 |    documentation |
 | Prepare software design document |    410 |    documentation |
+| Organize software requirements specification files |    190 |    documentation |
