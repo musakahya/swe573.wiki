@@ -229,6 +229,64 @@ There are 6 main reports that can be obtained from the Social Pill application: 
 ### Example Analysis and Interpretation
 ### Algorithms Used
 
+As mentioned before, Social Pill offers 6 types of reports and only 3 of them - sentiments, word cloud and bigram co-occurrence - are produced as a result of analytics-heavy activities. This section aims at introducing the algorithm that is used for each of these reports step-by-step so that the reader of this user manual is provided with an understanding about how the data analysis is performed and which steps raw data takes until getting presented to the end-user in the front-end.
+
+**Sentiments:**
+
+The sentiment analysis that is being performed in Social Pill relies on Python's Text Blob library. In this case, the steps below will include items not only about how Social Pills makes use of this library but also how the library itself works and what its internal dynamics are.
+
+1. Tweets that will be analyzed are sent to the sentiment() function in the views.py.
+2. Three empty arrays are initiated: One for negative tweets, one for positive tweets, and one for the neutral ones.
+3. Each tweet is sent to the TextBlob method that is provided by the TextBlob library.
+4. TextBlob calculates the polarity and subjectivity of each word in the tweet by using its dictionary of adjectives and word scores.
+5. Then, TextBlob uses a Naive Baise Classifier that is trained on the movie reviews dataset in order to produce the polarity of the entire tweet.
+6. Eventually, TextBlob returns a polarity number for each tweet.
+7. Tweets are added into one of the three arrays that are initialized at the beginning - negative, positive and neutral arrays - based on their polarity number.
+8. All three arrays are sent to the client-side of the application for becoming the data source of the sentiment chart and data table.
+
+**Word Cloud:**
+
+Preparation of the word cloud visualization starts in the server-side of the application and continues on the client-side of it, hence it would be fair to say that both sides are involved in making the word cloud work for the end-user. In this section, the tasks that each side performs are presented in an order where the server-side comes first and the client-side follows it.
+
+Server-side:
+
+1. Once tweets are pulled from Twitter and the database, they are sent into a function called cleanTweets().
+2. cleanTweets() function is responsible for cleaning the textual data by keeping the important or meaningful parts of it and removing the rest.
+3. It achieves this by removing URLs from the tweet, making sure that it only contains alphanumerical characters and no special characters.
+4. Once the initial cleaning of the tweets is complete, then they are sent to a function called findWords().
+5. This function is tasked with extracting individual words from long sentences, or in this case tweets.
+6. findWords() satisfies this requirement by splitting every tweet by its words, eliminating all words that consist of less than 3 characters, turning every letter to lower case letter, and finally eliminating stopwords from the obtained set of individual words. Here, it uses stopwords that are obtained from the nltk library.
+7. After all this processing effort, all words that are obtained from all tweets are sent back to the client-side of the application.
+
+Client-side:
+
+1. The main role that the client-side of the application plays in this scenario is that it counts the words that are retrieved from the server-side and comes up with a list of words that are used most.
+2. To do this, firstly it initializes an empty array.
+3. Then, it starts going through every word that is returned from the server-side one by one and adding the new ones into the empty array and increasing the count by one. If the word already exists in the array, then it only increases the count by one without adding a duplicate of it to the array.
+4. At the end of this processing, the array is ready to be sorted by the count of words in order to find which words are used most.
+5. After getting the sorted version of the array, only the first 100 of them are included in the word cloud visualization in order to provide user with enough valuable but still readable information.
+
+**Bigram Co-occurrence:**
+
+Similar to the word cloud visualization, bigram co-occurrence report also goes through a set of processing activities that are taking place in both of the server-side and the client-side of the application. Following is a step-by-step explanation of what is the process of creating a graph out of the bigram data.
+
+Server-side:
+
+1. The function that is dedicated to creating bigrams is called co-occurrence. This function takes raw tweets as its input and outputs a dictionary where bigram is the key and the count of bigrams (how many times it is used) is the value.
+2. The first step the function takes upon receiving the raw tweets is that it goes through a set of data cleaning activities.
+3. It starts this cleaning by removing URLs and creating a list of words in every tweet in the lower case format.
+4. Afterwards, it runs the list of words by the nltk's stopwords library in order to eliminate words that do not contribute to the meaning of the tweet.
+5. Then, it moves on with removing mentions and short words (that are shorter than 3 letters). This is to ensure what goes into the bigram analysis provides the end-user with a meaningful outcome.
+6. Later on, bigram method from the nltk library is utilized for deriving bigrams from every cleaned tweet.
+7. Finally, bigrams that are captured in the previous step is fed into the counter functionality of collections library so that the count for every bigram can be obtained. Here, what is meant by the word "count" is how many times a bigram (set of consecutive words) is used within the given set of tweets.
+8. Once all these preprocessing and processing activities are completed, the final outcome is sent back to the client-side of the application for visualization.
+
+Client-side:
+
+1. This part of the application is responsible for identifying nodes and edges that will be used in the graph after receiving the data from the server-side.
+2. For this purpose, it starts with initialization two empty arrays: one for keeping nodes and the other one for keeping the start and end word of every edge. That way, it will be able to place nodes in the graph and draw the edges between the related nodes by going through the second array that already contains this information.
+3. After gathering the information of nodes and edges out of the data that is sent from the server-side, the client-side inputs these two arrays into a library called d3.js that takes care of development and the visualization of the graph.
+
 ## Troubleshooting
 
 **On the home page, spinners keep running forever with no data getting populated in "Your Dashboard" or "My Search History" sections:**
