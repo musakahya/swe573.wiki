@@ -1,4 +1,8 @@
-This document, that is known as Software Requirements Specifications, aims at bringing clarity to the details of the software to be built. It starts with an introduction of the project and extends its scope to cover functional and non-functional requirements that the final product is expected to satisfy.
+This document, which is known as Software Requirements Specifications, aims at bringing clarity to the details of the software to be built. It starts with an introduction of the project and extends its scope to cover functional and non-functional requirements that the final product is expected to satisfy.
+
+What is introduced new in the second iteration of the SRS file is as follows:
+
+* 
 
 ## Table of Contents
 * [Introduction](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification#1-introduction)
@@ -98,11 +102,13 @@ Displaying aggregated social media insights to the end user for the entered keyw
 | :------------- |:-------------|:-------------|
 | FR.3.1 | System fetches data from the selected social media platform for the given search term.      | 5 |
 | FR.3.2 | System turns data into easy to consume reports and charts via preprocessing and aggregation.      | 5 |
-| FR.3.3 | System identifies and highlights entities in the reports for the end user. Clicking an entity provides more information about the entity by pulling extra information from Wikidata.      | 5 |
-| FR.3.4 | Offer a view where a list of recent posts for the given subject from last 7 days is presented.      | 5 |
-| FR.3.5 | Offer a view where a list of people who are sending most posts for the given subject from last 7 days is presented.      | 5 |
-| FR.3.6 | Offer a view where a list of people who are getting the most interaction for the given subject from last 7 days is presented.| 5 |
-| FR.3.7 | Offer a view where a daily line chart showing the count of posts under the given topic from last 7 days is presented.      | 5 |
+| FR.3.3 | System identifies and highlights entities in the reports for the end-user.    | 5 |
+| FR.3.4 | Offer a view where a list of recent posts for the given subject from the last 7 days is presented.      | 5 |
+| FR.3.5 | Offer a view where a list of hashtags that are used most from the last 7 days is presented.     | 5 |
+| FR.3.6 | Offer a view where a list of mentions that are used most from the last 7 days is presented.| 5 |
+| FR.3.7 | Offer a view where a sentiment analysis of a given set of posts is provided.      | 5 |
+| FR.3.8 | Offer a view where a word cloud visualization of a given set of posts is provided.      | 5 |
+| FR.3.9 | Offer a view where a bigram co-occurrunce graph visualization of a given set of posts is provided.      | 5 |
 
 ### FR.4 Search History
 
@@ -111,29 +117,29 @@ Search History section that will be located inside the landing page gives end us
 | Req. # | Requirement | Priority |
 | :------------- |:-------------|:-------------|
 | FR.4.1 | System saves all search actions performed by the user.    | 5 |
-| FR.4.2 | User sees last 10 keywords searched by him/her in the landing page in a tabular format.    | 5 |
-| FR.4.3 | User is able to repeat a previous search by clicking "Repeat" button.    | 5 |
+| FR.4.2 | User sees the last 10 keywords searched by him/her in the landing page in a tabular format.    | 5 |
+| FR.4.3 | User is able to repeat a previous search by clicking the "Repeat" button.    | 5 |
 | FR.4.4 | Repeating a previous search starts a fresh search for the given keyword.    | 5 |
 
 ### FR.5 Others
 | Req. # | Requirement | Priority |
 | :------------- |:-------------|:-------------|
-| FR.5.1 | Data is updated in the back end and user view is refreshed on a regular cadence.      | 5 |
+| FR.5.1 | Data is updated in the back end and the user view is refreshed on a regular cadence.      | 5 |
 
 ## 4. Non-functional Requirements
 
-Non-functional requirements are grouped under performance, security, privacy, sustainability and usability categories.
+Non-functional requirements are grouped under categories such as performance, security, privacy, sustainability, and usability.
 
 | Req. # | Category | Requirement | Priority | 
 | :------------- | :------------- |:-------------|:-------------|
 | NFR.1.1      | Performance      | The app is able to serve 100 concurrent users. | 5 |
 | NFR.1.2      | Performance      | Site is highly available to users from different regions. | 3 |
 | NFR.2.1      | Security      | User credentials are kept safe and encrypted. | 5 |
-| NFR.2.2      | Security      | Secret values are not hard coded in the codebase and not shared in GitHub. | 5 |
+| NFR.2.2      | Security      | Secret values are not hardcoded in the codebase and not shared in GitHub. | 5 |
 | NFR.3.1      | Privacy      | Historical data is kept safe and private. | 5 |
 | NFR.3.2      | Privacy      | No user can see other user's historical data. | 5 |
-| NFR.3.3      | Privacy      | No profiling is done based on the data collected from the social media. |
-| NFR.4.1      | Sustainability      | Database can scale to higher capacity. | 3 |
+| NFR.3.3      | Privacy      | No profiling is done based on the data collected from social media. |
+| NFR.4.1      | Sustainability      | Database can scale to a higher capacity. | 3 |
 | NFR.4.2      | Sustainability      | Disaster recovery is planned. | 3 |
 | NFR.4.3      | Sustainability      | It is easy to do future deployments. | 4 |
 | NFR.4.4      | Sustainability      | Project is documented with details. | 5 |
@@ -147,24 +153,24 @@ This section describes the main user flows that can be performed within the appl
 ### Scenario 1: Brand new user registers to the application and searches for a keyword
  
 1. A brand new user visits the application link and is presented with a login screen
-2. User signs up by clicking Register button from the login screen
-3. After completing the registration process and verifying email address, user is welcomed to the landing page of the application
-4. User searches for a keyword by using the search box in the home page
+2. User signs up by clicking the Register button from the login screen
+3. After completing the registration process and verifying the email address, the user is welcomed to the landing page of the application
+4. User searches for a keyword by using the search box on the home page
 5. Results page shows the reports and charts for the given keyword
 
 ### Scenario 2: Existing user searches for a new keyword
  
 1. An existing user visits the application link and is presented with a login screen
 2. User logs into via providing a valid username and a password
-3. Upon successful login, user is directed to the landing page of the application
-4. User searches for a keyword by using the search box in the home page
+3. Upon successful login, the user is directed to the landing page of the application
+4. User searches for a keyword by using the search box on the home page
 5. Results page shows the reports and charts for the given keyword
 
 ### Scenario 3: Existing user repeats a previous search
  
 1. An existing user visits the application link and is presented with a login screen
 2. User logs into via providing a valid username and a password
-3. Upon successful login, user is directed to the landing page of the application
-4. User navigates to the Search History section in the landing page
+3. Upon successful login, the user is directed to the landing page of the application
+4. User navigates to the Search History section on the landing page
 5. User clicks Repeat button for a search term that was previously used
 6. Results page shows the reports and charts for the given keyword with up to date information
