@@ -3,7 +3,7 @@
 
 ## Project Deliverables
 
-* [Requirements](https://github.com/musakahya/swe573/wiki/Effort-Tracking)
+* Requirements: [v1](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification-v1) and [v2](https://github.com/musakahya/swe573/wiki/Software-Requirements-Specification-v2)
 * [Design (Software & Mockups)](https://github.com/musakahya/swe573/wiki/Software-Design-Document)
 * [System Manual](https://github.com/musakahya/swe573/wiki/System-Manual)
 * [User Manual](https://github.com/musakahya/swe573/wiki/User-Manual)
