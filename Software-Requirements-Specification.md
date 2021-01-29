@@ -168,38 +168,3 @@ This section describes the main user flows that can be performed within the appl
 4. User navigates to the Search History section in the landing page
 5. User clicks Repeat button for a search term that was previously used
 6. Results page shows the reports and charts for the given keyword with up to date information
-
-## 6. Use Case Diagram
-
-![](https://i.ibb.co/PQTVCWJ/use-case.png)
-
-## 7. External Interface Requirements
-### User Interfaces (mockups)
-
-Pages that constitute the entire user experience are depicted as follows.
-
-Login Page
-
-![](https://i.ibb.co/0hxyKWJ/login.png)
-
-Home Page
-
-![](https://i.ibb.co/4drQBKP/landing-page.png)
-
-Results Page
-
-![](https://i.ibb.co/zGnH6gq/popular-people.png)
-
-### Software Interfaces
-
-Software components used in the development of this product is presented as follows. The architecture is still in progress.
-
-![](https://i.ibb.co/NWmVTp8/573-Project-Architecture.jpg)
-
-The application is expected to have interaction with the following external APIs:
-
-* Reddit API
-* Wikidata API
-* TagMe API
-
-## 8. References
