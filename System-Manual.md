@@ -67,71 +67,20 @@ The target audience of this document is those who are looking for running Social
 
 ## Installation Instructions
 
+**Running the application locally:**
+
+* Install the latest version of Docker and docker-compose command on the computer.
 * Pull the code from the **release** branch of [the Git repository](https://github.com/musakahya/swe573)
-* In the root folder (where backend and frontend folders available), run the Dockerfile
-* Dockerfile instructions are shared below without secret keys and environment variables. These are only included in the "System Manual" section of the final project report that is sent to the professor.
+* Navigate to the root folder of the project - the folder where backend and frontend folders exist.
+* Create a new file called docker-compose.yml. Its content is delivered to the course instructor in the final report considering that it can not be shared here or checked out to the git repository because of security reasons.
+* After creating the docker-compose.yml file, open terminal and run "docker-compose up" command in the same root folder.
+* Upon successful build of the application, navigate to localhost:3000/app to start using the application.
 
-`FROM python:3.6`
+**Deploying the application to cloud:**
 
-`# Install curl, nodejs, & yarn`
-
-`RUN apt-get -y install curl \`
-  `&& curl -sL https://deb.nodesource.com/setup_12.x | bash \`
-  `&& apt-get install nodejs \`
-  `&& curl -o- -L https://yarnpkg.com/install.sh | bash`
-
-`# Go to backend directory`
-
-`WORKDIR /app/backend`
-
-`# Install back-end dependencies`
-
-`COPY ./backend/requirements.txt /app/backend/`
-
-`RUN pip3 install --upgrade pip -r requirements.txt`
-
-`# Install front-end dependencies`
-
-`WORKDIR /app/frontend`
-
-`COPY ./frontend/package.json ./frontend/yarn.lock /app/frontend/`
-
-`RUN $HOME/.yarn/bin/yarn install`
-
-`# Move everything under the app directory`
-
-`COPY . /app/`
-
-`# Build static front-end files with yarn`
-
-`RUN $HOME/.yarn/bin/yarn build`
-
-`# Move all static files to the root folder except index.html`
-
-`WORKDIR /app/frontend/build`
-
-`RUN mkdir root && mv *.ico *.json root`
-
-`# Collect static files`
-
-`RUN mkdir /app/backend/staticfiles`
-
-`# Change directory to /app`
-
-`WORKDIR /app`
-
-`# SECRET_KEY is included only as a placeholder. Please use the real secret key together with other environment variables that are shared in the system manual section of the final project report.`
-
-`RUN DJANGO_SETTINGS_MODULE=api.settings.production \`
-
-  `SECRET_KEY=somethingsupersecret \`
-
-  `python3 backend/manage.py collectstatic --noinput`
-
-`# Decision of which port to use needs to be left to Heroku for the cloud deployment. For running the application locally, it needs to be set manually to the desired port.`
-
-`EXPOSE $PORT`
-
-`# Start the application`
-
-`CMD python3 backend/manage.py runserver 0.0.0.0:$PORT`
+* Install the latest version of Docker on the computer.
+* Pull the code from the **release** branch of [the Git repository](https://github.com/musakahya/swe573)
+* Navigate to the root folder of the project - the folder where backend and frontend folders exist.
+* Open Dockerfile and replace its content with the content that is delivered to the course instructor in the final report. This is again for keeping secret keys secure.
+* Build containers using the Dockerfile.
+* Push the container to the desired cloud provider.
