@@ -3,6 +3,19 @@
 
 It uses React on the client-side Django on the server-side, AWS as the database service provider, and Heroku as the hosting provider.
 
+
+***
+
+![](https://i.ibb.co/k3ZbpS5/Rct.png)
+![](https://i.ibb.co/k2KnSG9/Django-logo-positive.png)
+![](https://i.ibb.co/QNF0fqh/Psql.jpg)
+![](https://i.ibb.co/mBNYjyL/Aws.png)
+![](https://i.ibb.co/Stwhg3k/Heroku.png)    
+
+***
+
+
+
 ### Click here to access [Social Pill](https://tranquil-cliffs-31744.herokuapp.com/app).
 
 ## Project Deliverables
