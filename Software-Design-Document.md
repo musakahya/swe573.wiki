@@ -33,6 +33,7 @@ This document is mainly scoped around explaining critical design decisions that 
 ### Constraints
 
 * The web application relies on Heroku's free plan.
+* Heroku stops the application after a period of time where there is no usage and restarts it again upon a new user visiting. This may cause the first user who is coming after a while experience a slowness as the application would be rebooted by Heroku.
 * The database relies on Amazon's free RDS PostgreSQL offering.
 * React framework is used for building the front-end side of the application.
 * Django framework is used for building the back-end side of the application.
