@@ -3,15 +3,9 @@
 
 It uses React on the client-side Django on the server-side, PostgreSQL as the database, AWS as the database service provider, and Heroku as the hosting provider.
 
-***
-
-![](https://i.ibb.co/k3ZbpS5/Rct.png)
-![](https://i.ibb.co/k2KnSG9/Django-logo-positive.png)
-![](https://i.ibb.co/QNF0fqh/Psql.jpg)
-![](https://i.ibb.co/mBNYjyL/Aws.png)
-![](https://i.ibb.co/Stwhg3k/Heroku.png)    
-
-***
+## Go to Social Pill
+* [Click here.](https://tranquil-cliffs-31744.herokuapp.com/app)
+* Create a new account or use the demo account. Email address: demo@swe573.com, password: swedemo11
 
 ## Project Deliverables
 
@@ -42,3 +36,13 @@ It uses React on the client-side Django on the server-side, PostgreSQL as the da
 * [How to draw a graph with React? Which library to use?](https://github.com/musakahya/swe573/wiki/Research-Topics#how-to-run-react-and-django-together-locally)
 
 * [How to deploy React + Django app to cloud?](https://github.com/musakahya/swe573/wiki/Research-Topics#how-to-run-react-and-django-together-locally)
+
+***
+
+![](https://i.ibb.co/k3ZbpS5/Rct.png)
+![](https://i.ibb.co/k2KnSG9/Django-logo-positive.png)
+![](https://i.ibb.co/QNF0fqh/Psql.jpg)
+![](https://i.ibb.co/mBNYjyL/Aws.png)
+![](https://i.ibb.co/Stwhg3k/Heroku.png)    
+
+***
