@@ -100,7 +100,7 @@ Task           | Duration (minutes)  | Type of Work (based on labels)  |
 |:-------------| :-----|:-----|
 | Deployment |    1200 |    setup, deployment  |
 
-### Week 15 (1202 mins)
+### Week 15 (1634 mins)
 
 Task           | Duration (minutes)  | Type of Work (based on labels)  |
 |:-------------| :-----|:-----|
@@ -108,4 +108,5 @@ Task           | Duration (minutes)  | Type of Work (based on labels)  |
 | Prepare system manual |    60 |    documentation |
 | Prepare software design document |    410 |    documentation |
 | Organize software requirements specification files |    190 |    documentation |
+| Fixing bugs|    610 |    setup, deployment  |
 | Fixing bugs|    278 |    setup, deployment  |
