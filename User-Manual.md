@@ -37,6 +37,8 @@ There are also items that are out of the scope for this user manual which mostly
 
 This section of the manual is organized around the set of activities that an end-user can perform while experimenting with Social Pill. The activities are presented in an ordered fashion that provides the reader with an understanding of the flow of the application that starts from the very beginning, where the end-user signs in to the application, to the very end where all of the available functionalities are experienced by the end-user.
 
+**Important Notice:** Before starting to go through the different sections of the application, it is worth noting that the application is currently hosted at Heroku cloud and Heroku does stop the application after a period of time where there is no usage and restarts it when there is a user visiting the application again. Even though this situation does not impact the availability of the application, it may cause the first user who visits the application after a while experience a level of slowness. When this happens, please wait until the page load is finished. It is observed that this process may take up to 2 minutes.
+
 ### 1. Access
 
 Application link: [https://tranquil-cliffs-31744.herokuapp.com/app](https://tranquil-cliffs-31744.herokuapp.com/app)
