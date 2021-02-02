@@ -38,7 +38,6 @@ It uses React on the client-side Django on the server-side, PostgreSQL as the da
 * [How to deploy React + Django app to cloud?](https://github.com/musakahya/swe573/wiki/Research-Topics#how-to-run-react-and-django-together-locally)
 
 ***
-
 ![](https://i.ibb.co/k3ZbpS5/Rct.png)
 
 
