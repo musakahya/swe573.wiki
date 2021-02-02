@@ -13,7 +13,7 @@ It uses React on the client-side Django on the server-side, PostgreSQL as the da
 * [Design (Software & Mockups)](https://github.com/musakahya/swe573/wiki/Software-Design-Document)
 * [System Manual](https://github.com/musakahya/swe573/wiki/System-Manual)
 * [User Manual](https://github.com/musakahya/swe573/wiki/User-Manual)
-* [Test Results](https://github.com/musakahya/swe573/wiki/Effort-Tracking)
+* [Test Results](https://github.com/musakahya/swe573/wiki/Test-Results)
 
 ## Project Management Activities
 
